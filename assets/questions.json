@@ -1,0 +1,4234 @@
+{
+  "questions": [
+    {
+      "id": "I001",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/KR_road_sign_227.svg/250px-KR_road_sign_227.svg.png",
+      "questionText": {
+        "ko": "이 표지판의 의미는 무엇입니까?",
+        "uz": "Bu belgi nimani anglatadi?",
+        "ru": "Что означает этот знак?",
+        "vi": "Biển báo này có nghĩa gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "일시정지",
+            "uz": "To'xtash (Stop)",
+            "ru": "Остановка (Stop)",
+            "vi": "Dừng lại (Stop)"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "서행",
+            "uz": "Sekinlashtiruv",
+            "ru": "Замедление",
+            "vi": "Giảm tốc"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "양보",
+            "uz": "Yo'l berish",
+            "ru": "Уступить дорогу",
+            "vi": "Nhường đường"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "진입금지",
+            "uz": "Kirish man etilgan",
+            "ru": "Въезд запрещен",
+            "vi": "Cấm vào"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "빨간색 팔각형 정지 표지판입니다. 완전히 멈춰야 합니다.",
+        "uz": "Qizil sakkiz burchakli STOP belgisi. To'liq to'xtash kerak.",
+        "ru": "Красный восьмиугольный знак STOP. Необходимо полностью остановиться.",
+        "vi": "Biển STOP hình bát giác màu đỏ. Phải dừng hoàn toàn."
+      },
+      "category": "주의표지"
+    },
+    {
+      "id": "I002",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/KR_road_sign_106.svg/250px-KR_road_sign_106.svg.png",
+      "questionText": {
+        "ko": "이 표지판은 무엇을 의미합니까?",
+        "uz": "Bu belgi nimani bildiradi?",
+        "ru": "Что обозначает этот знак?",
+        "vi": "Biển báo này nghĩa là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "어린이 보호구역",
+            "uz": "Bolalar himoya hududi",
+            "ru": "Детская зона",
+            "vi": "Khu vực bảo vệ trẻ em"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "보행자 전용도로",
+            "uz": "Piyodalar yo'li",
+            "ru": "Пешеходная зона",
+            "vi": "Đường dành cho người đi bộ"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "횡단보도",
+            "uz": "Piyodalar o'tish joyi",
+            "ru": "Пешеходный переход",
+            "vi": "Vạch sang đường"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "학교 앞",
+            "uz": "Maktab oldida",
+            "ru": "Перед школой",
+            "vi": "Trước trường học"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "어린이 보호구역(스쿨존) 표지판입니다. 제한속도 30km/h입니다.",
+        "uz": "Bolalar himoya zonasi (School Zone) belgisi. Tezlik chegarasi 30 km/soat.",
+        "ru": "Знак детской зоны (школьная зона). Ограничение скорости 30 км/ч.",
+        "vi": "Biển báo khu bảo vệ trẻ em. Giới hạn tốc độ 30km/h."
+      },
+      "category": "주의표지"
+    },
+    {
+      "id": "I003",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/KR_road_sign_113.svg/250px-KR_road_sign_113.svg.png",
+      "questionText": {
+        "ko": "이 표지판의 의미는?",
+        "uz": "Bu belgining ma'nosi?",
+        "ru": "Значение этого знака?",
+        "vi": "Ý nghĩa biển báo?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "미끄러운 도로",
+            "uz": "Sirg'anchiq yo'l",
+            "ru": "Скользкая дорога",
+            "vi": "Đường trơn"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "급커브 도로",
+            "uz": "Keskin burilish",
+            "ru": "Крутой поворот",
+            "vi": "Đường cua gấp"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "과속방지턱",
+            "uz": "Tezlikni kamaytiruvchi to'siq",
+            "ru": "Лежачий полицейский",
+            "vi": "Gờ giảm tốc"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "비탈길",
+            "uz": "Nishablik yo'l",
+            "ru": "Крутой склон",
+            "vi": "Đường dốc"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "미끄러운 도로 주의 표지판입니다. 속도를 줄이고 조심히 운전하세요.",
+        "uz": "Sirg'anchiq yo'l haqida ogohlantirish. Tezlikni kamaytiring va ehtiyot bo'ling.",
+        "ru": "Предупреждение о скользкой дороге. Снизьте скорость и будьте осторожны.",
+        "vi": "Cảnh báo đường trơn. Giảm tốc độ và cẩn thận."
+      },
+      "category": "주의표지"
+    },
+    {
+      "id": "I004",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/KR_road_sign_102.svg/250px-KR_road_sign_102.svg.png",
+      "questionText": {
+        "ko": "이 표지판은 무엇을 나타냅니까?",
+        "uz": "Bu belgi nimani ko'rsatadi?",
+        "ru": "Что показывает этот знак?",
+        "vi": "Biển báo này chỉ gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "우측 급커브",
+            "uz": "O'ngga keskin burilish",
+            "ru": "Крутой поворот направо",
+            "vi": "Rẽ phải gấp"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "좌측 급커브",
+            "uz": "Chapga keskin burilish",
+            "ru": "Крутой поворот налево",
+            "vi": "Rẽ trái gấp"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "연속 커브",
+            "uz": "Ketma-ket burilishlar",
+            "ru": "Серия поворотов",
+            "vi": "Nhiều khúc cua"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "Y자형 교차로",
+            "uz": "Y shaklidagi choraha",
+            "ru": "Y-образный перекресток",
+            "vi": "Giao lộ chữ Y"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "우측 급커브 도로 표지판입니다. 속도를 줄이고 우측 커브를 조심하세요.",
+        "uz": "O'ngga keskin burilish belgisi. Tezlikni kamaytiring va o'ng tomonga burilishga tayyor bo'ling.",
+        "ru": "Знак крутого поворота направо. Снизьте скорость и будьте готовы к повороту.",
+        "vi": "Biển báo rẽ phải gấp. Giảm tốc và chuẩn bị rẽ."
+      },
+      "category": "주의표지"
+    },
+    {
+      "id": "I005",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/KR_road_sign_119.svg/250px-KR_road_sign_119.svg.png",
+      "questionText": {
+        "ko": "이 표지판의 뜻은?",
+        "uz": "Bu belgining ma'nosi?",
+        "ru": "Значение этого знака?",
+        "vi": "Nghĩa của biển báo?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "신호기",
+            "uz": "Svetofor",
+            "ru": "Светофор",
+            "vi": "Đèn tín hiệu"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "철길건널목",
+            "uz": "Temir yo'l o'tish joyi",
+            "ru": "Железнодорожный переезд",
+            "vi": "Đường ray"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "교차로",
+            "uz": "Choraha",
+            "ru": "Перекресток",
+            "vi": "Giao lộ"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "양방향 통행",
+            "uz": "Ikki tomonlama harakat",
+            "ru": "Двустороннее движение",
+            "vi": "Đường hai chiều"
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "철길 건널목 표지판입니다. 반드시 일시정지하고 좌우를 확인하세요.",
+        "uz": "Temir yo'l o'tish joyi belgisi. Albatta to'xtab, ikki tomonni tekshiring.",
+        "ru": "Знак железнодорожного переезда. Обязательно остановитесь и проверьте с обеих сторон.",
+        "vi": "Biển báo đường ray. Phải dừng và kiểm tra hai bên."
+      },
+      "category": "주의표지"
+    },
+    {
+      "id": "I006",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/KR_road_sign_110.svg/250px-KR_road_sign_110.svg.png",
+      "questionText": {
+        "ko": "이 표지판은 무엇을 경고합니까?",
+        "uz": "Bu belgi nima haqida ogohlantiradi?",
+        "ru": "О чем предупреждает этот знак?",
+        "vi": "Biển báo này cảnh báo gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "낙석 위험",
+            "uz": "Tosh tushish xavfi",
+            "ru": "Опасность камнепада",
+            "vi": "Nguy hiểm đá rơi"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "공사중",
+            "uz": "Qurilish ishlari",
+            "ru": "Ремонтные работы",
+            "vi": "Đang thi công"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "노면 고르지 못함",
+            "uz": "Notekis yo'l",
+            "ru": "Неровная дорога",
+            "vi": "Đường không bằng phẳng"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "과속방지턱",
+            "uz": "Tezlik to'sig'i",
+            "ru": "Лежачий полицейский",
+            "vi": "Gờ giảm tốc"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "낙석 주의 표지판입니다. 산길이나 절벽 근처에서 돌이 떨어질 수 있습니다.",
+        "uz": "Tosh tushishi haqida ogohlantirish. Tog' yo'li yoki jarlik yonida toshlar tushishi mumkin.",
+        "ru": "Предупреждение о камнепаде. На горных дорогах или у обрывов возможно падение камней.",
+        "vi": "Cảnh báo đá rơi. Có thể có đá rơi trên đường núi hoặc gần vách đá."
+      },
+      "category": "주의표지"
+    },
+    {
+      "id": "I007",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/KR_road_sign_201.svg/250px-KR_road_sign_201.svg.png",
+      "questionText": {
+        "ko": "이 표지판의 의미는?",
+        "uz": "Bu belgining ma'nosi?",
+        "ru": "Что означает этот знак?",
+        "vi": "Biển báo này có nghĩa gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "통행금지",
+            "uz": "O'tish man etilgan",
+            "ru": "Движение запрещено",
+            "vi": "Cấm đi"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "진입금지",
+            "uz": "Kirish taqiqlangan",
+            "ru": "Въезд запрещен",
+            "vi": "Cấm vào"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "주차금지",
+            "uz": "To'xtash man etilgan",
+            "ru": "Парковка запрещена",
+            "vi": "Cấm đỗ"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "일방통행",
+            "uz": "Bir tomonlama harakat",
+            "ru": "Одностороннее движение",
+            "vi": "Đường một chiều"
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "진입금지 표지판입니다. 이 방향으로 차량이 들어갈 수 없습니다.",
+        "uz": "Kirish taqiqlangan belgisi. Bu yo'nalishda transport vositasi kira olmaydi.",
+        "ru": "Знак 'Въезд запрещен'. Транспорт не может въезжать в этом направлении.",
+        "vi": "Biển 'Cấm vào'. Xe không được đi vào hướng này."
+      },
+      "category": "규제표지"
+    },
+    {
+      "id": "I008",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/KR_road_sign_217.svg/250px-KR_road_sign_217.svg.png",
+      "questionText": {
+        "ko": "이 표지판은?",
+        "uz": "Bu belgi?",
+        "ru": "Этот знак?",
+        "vi": "Biển báo này?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "좌회전 금지",
+            "uz": "Chapga burilish man etilgan",
+            "ru": "Поворот налево запрещен",
+            "vi": "Cấm rẽ trái"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "우회전 금지",
+            "uz": "O'ngga burilish man etilgan",
+            "ru": "Поворот направо запрещен",
+            "vi": "Cấm rẽ phải"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "유턴 금지",
+            "uz": "U-burilish man etilgan",
+            "ru": "Разворот запрещен",
+            "vi": "Cấm quay đầu"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "직진 금지",
+            "uz": "To'g'ri yurish man etilgan",
+            "ru": "Прямо запрещено",
+            "vi": "Cấm đi thẳng"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "좌회전 금지 표지판입니다. 이 지점에서 좌회전할 수 없습니다.",
+        "uz": "Chapga burilish taqiqlangan belgisi. Bu joyda chapga burilish mumkin emas.",
+        "ru": "Знак 'Поворот налево запрещен'. Нельзя поворачивать налево в этом месте.",
+        "vi": "Biển 'Cấm rẽ trái'. Không được rẽ trái tại đây."
+      },
+      "category": "규제표지"
+    },
+    {
+      "id": "I009",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/KR_road_sign_306.svg/250px-KR_road_sign_306.svg.png",
+      "questionText": {
+        "ko": "이 표지판의 뜻은?",
+        "uz": "Bu belgining ma'nosi?",
+        "ru": "Что означает этот знак?",
+        "vi": "Ý nghĩa biển báo?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "자전거 전용도로",
+            "uz": "Velosiped yo'li",
+            "ru": "Велосипедная дорожка",
+            "vi": "Đường dành cho xe đạp"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "보행자 전용도로",
+            "uz": "Piyodalar yo'li",
+            "ru": "Пешеходная дорожка",
+            "vi": "Đường dành cho người đi bộ"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "자전거 및 보행자 겸용도로",
+            "uz": "Velosiped va piyodalar yo'li",
+            "ru": "Велосипедно-пешеходная дорожка",
+            "vi": "Đường xe đạp và người đi bộ"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "자전거 주차장",
+            "uz": "Velosiped to'xtash joyi",
+            "ru": "Парковка для велосипедов",
+            "vi": "Bãi đỗ xe đạp"
+          }
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": {
+        "ko": "자전거 및 보행자 겸용도로 표지판입니다. 자전거와 보행자가 함께 이용합니다.",
+        "uz": "Velosiped va piyodalar uchun umumiy yo'l belgisi. Velosipedchilar va piyodalar birgalikda foydalanadi.",
+        "ru": "Знак общей велосипедно-пешеходной дорожки. Совместное использование велосипедистами и пешеходами.",
+        "vi": "Biển đường chung cho xe đạp và người đi bộ. Sử dụng chung cho cả hai."
+      },
+      "category": "지시표지"
+    },
+    {
+      "id": "I010",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/KR_road_sign_301.svg/250px-KR_road_sign_301.svg.png",
+      "questionText": {
+        "ko": "이 표지판은 무엇을 알려줍니까?",
+        "uz": "Bu belgi nimani bildiradi?",
+        "ru": "О чем сообщает этот знак?",
+        "vi": "Biển báo này thông báo gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "고속도로 시작",
+            "uz": "Avtomagistral boshlanishi",
+            "ru": "Начало автострады",
+            "vi": "Bắt đầu cao tốc"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "자동차 전용도로",
+            "uz": "Avtomobillar uchun yo'l",
+            "ru": "Дорога только для автомобилей",
+            "vi": "Đường dành cho ô tô"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "일반도로",
+            "uz": "Oddiy yo'l",
+            "ru": "Обычная дорога",
+            "vi": "Đường thường"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "국도",
+            "uz": "Davlat yo'li",
+            "ru": "Национальная дорога",
+            "vi": "Quốc lộ"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "고속도로 시작 표지판입니다. 이후부터 고속도로 규칙을 따라야 합니다.",
+        "uz": "Avtomagistral boshlanishi belgisi. Bundan keyin avtomagistral qoidalariga rioya qilish kerak.",
+        "ru": "Знак начала автострады. Далее необходимо соблюдать правила автострады.",
+        "vi": "Biển bắt đầu cao tốc. Tiếp theo phải tuân theo luật cao tốc."
+      },
+      "category": "보조표지"
+    },
+    {
+      "id": "I011",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/KR_road_sign_128.svg/250px-KR_road_sign_128.svg.png",
+      "questionText": {
+        "ko": "이 표지판의 의미는?",
+        "uz": "Bu belgining ma'nosi?",
+        "ru": "Значение этого знака?",
+        "vi": "Nghĩa của biển này?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "강풍 주의",
+            "uz": "Kuchli shamol haqida ogohlantirish",
+            "ru": "Осторожно, сильный ветер",
+            "vi": "Cảnh báo gió mạnh"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "횡풍 주의",
+            "uz": "Yon shamol haqida ogohlantirish",
+            "ru": "Осторожно, боковой ветер",
+            "vi": "Cảnh báo gió ngang"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "비행기 주의",
+            "uz": "Samolyot haqida ogohlantirish",
+            "ru": "Осторожно, самолеты",
+            "vi": "Cảnh báo máy bay"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "폭풍 주의",
+            "uz": "Bo'ron haqida ogohlantirish",
+            "ru": "Осторожно, буря",
+            "vi": "Cảnh báo bão"
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "횡풍 주의 표지판입니다. 다리나 해안 도로에서 옆에서 강한 바람이 불 수 있습니다.",
+        "uz": "Yon shamol haqida ogohlantirish. Ko'prik yoki dengiz yo'lida yondan kuchli shamol bo'lishi mumkin.",
+        "ru": "Предупреждение о боковом ветре. На мостах или прибрежных дорогах возможен сильный боковой ветер.",
+        "vi": "Cảnh báo gió ngang. Trên cầu hoặc đường ven biển có thể có gió mạnh từ bên."
+      },
+      "category": "주의표지"
+    },
+    {
+      "id": "I012",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/KR_road_sign_216.svg/250px-KR_road_sign_216.svg.png",
+      "questionText": {
+        "ko": "이 표지판은 무엇을 금지합니까?",
+        "uz": "Bu belgi nimani taqiqlaydi?",
+        "ru": "Что запрещает этот знак?",
+        "vi": "Biển này cấm gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "주차 및 정차 금지",
+            "uz": "To'xtash va turish man etilgan",
+            "ru": "Стоянка и остановка запрещены",
+            "vi": "Cấm đỗ và dừng"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "주차 금지",
+            "uz": "Faqat turish man etilgan",
+            "ru": "Только стоянка запрещена",
+            "vi": "Chỉ cấm đỗ"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "정차 금지",
+            "uz": "Faqat to'xtash man etilgan",
+            "ru": "Только остановка запрещена",
+            "vi": "Chỉ cấm dừng"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "적재물 하역 금지",
+            "uz": "Yuk tushirish man etilgan",
+            "ru": "Разгрузка запрещена",
+            "vi": "Cấm dỡ hàng"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "주차 및 정차 금지 표지판입니다. 이 구역에서 차를 세울 수 없습니다.",
+        "uz": "To'xtash va turish taqiqlangan belgisi. Bu hududda avtomobilni to'xtatib bo'lmaydi.",
+        "ru": "Знак запрета стоянки и остановки. Нельзя останавливаться в этой зоне.",
+        "vi": "Biển cấm đỗ và dừng. Không được dừng xe trong khu vực này."
+      },
+      "category": "규제표지"
+    },
+    {
+      "id": "I013",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/KR_road_sign_214.svg/250px-KR_road_sign_214.svg.png",
+      "questionText": {
+        "ko": "이 표지판이 의미하는 것은?",
+        "uz": "Bu belgi nimani anglatadi?",
+        "ru": "Что означает этот знак?",
+        "vi": "Biển này có nghĩa gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "앞지르기 금지",
+            "uz": "Quvib o'tish man etilgan",
+            "ru": "Обгон запрещен",
+            "vi": "Cấm vượt"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "속도제한",
+            "uz": "Tezlik chegarasi",
+            "ru": "Ограничение скорости",
+            "vi": "Giới hạn tốc độ"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "차간거리 확보",
+            "uz": "Masofani saqlash",
+            "ru": "Держать дистанцию",
+            "vi": "Giữ khoảng cách"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차선변경 금지",
+            "uz": "Bo'lakni o'zgartirish man etilgan",
+            "ru": "Смена полосы запрещена",
+            "vi": "Cấm đổi làn"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "앞지르기 금지 표지판입니다. 다른 차량을 추월할 수 없습니다.",
+        "uz": "Quvib o'tish taqiqlangan belgisi. Boshqa transport vositalarini quvib o'tish mumkin emas.",
+        "ru": "Знак запрета обгона. Нельзя обгонять другие транспортные средства.",
+        "vi": "Biển cấm vượt. Không được vượt xe khác."
+      },
+      "category": "규제표지"
+    },
+    {
+      "id": "I014",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/KR_road_sign_125.svg/250px-KR_road_sign_125.svg.png",
+      "questionText": {
+        "ko": "이 표지판은 무엇을 경고합니까?",
+        "uz": "Bu belgi nima haqida ogohlantiradi?",
+        "ru": "О чем предупреждает этот знак?",
+        "vi": "Biển này cảnh báo gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "야생동물 출현",
+            "uz": "Yovvoyi hayvonlar paydo bo'lishi",
+            "ru": "Появление диких животных",
+            "vi": "Động vật hoang dã xuất hiện"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "가축 출현",
+            "uz": "Uy hayvonlari paydo bo'lishi",
+            "ru": "Появление домашних животных",
+            "vi": "Gia súc xuất hiện"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "동물원 앞",
+            "uz": "Hayvonot bog'i oldida",
+            "ru": "Перед зоопарком",
+            "vi": "Trước vườn thú"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "동물병원",
+            "uz": "Veterinariya shifoxonasi",
+            "ru": "Ветеринарная клиника",
+            "vi": "Bệnh viện thú y"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "야생동물 주의 표지판입니다. 사슴 등 야생동물이 도로에 나타날 수 있습니다.",
+        "uz": "Yovvoyi hayvonlar haqida ogohlantirish. Bug'u va boshqa hayvonlar yo'lda paydo bo'lishi mumkin.",
+        "ru": "Предупреждение о диких животных. Олени и другие животные могут появиться на дороге.",
+        "vi": "Cảnh báo động vật hoang dã. Hươu và động vật khác có thể xuất hiện trên đường."
+      },
+      "category": "주의표지"
+    },
+    {
+      "id": "I015",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/KR_road_sign_304.svg/250px-KR_road_sign_304.svg.png",
+      "questionText": {
+        "ko": "이 표지판의 의미는?",
+        "uz": "Bu belgining ma'nosi?",
+        "ru": "Что означает этот знак?",
+        "vi": "Ý nghĩa biển báo?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "우회전",
+            "uz": "O'ngga burilish",
+            "ru": "Поворот направо",
+            "vi": "Rẽ phải"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "좌회전",
+            "uz": "Chapga burilish",
+            "ru": "Поворот налево",
+            "vi": "Rẽ trái"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "직진",
+            "uz": "To'g'ri yurish",
+            "ru": "Прямо",
+            "vi": "Đi thẳng"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "유턴",
+            "uz": "U-burilish",
+            "ru": "Разворот",
+            "vi": "Quay đầu"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "우회전 표지판입니다. 우측으로만 회전할 수 있습니다.",
+        "uz": "O'ngga burilish belgisi. Faqat o'ng tomonga burilish mumkin.",
+        "ru": "Знак поворота направо. Можно поворачивать только направо.",
+        "vi": "Biển rẽ phải. Chỉ được rẽ phải."
+      },
+      "category": "지시표지"
+    },
+    {
+      "id": "I016",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/KR_road_sign_202.svg/250px-KR_road_sign_202.svg.png",
+      "questionText": {
+        "ko": "이 표지판은 무엇을 의미합니까?",
+        "uz": "Bu belgi nimani anglatadi?",
+        "ru": "Что означает этот знак?",
+        "vi": "Biển báo này có nghĩa gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "차량 통행금지",
+            "uz": "Transport harakati man etilgan",
+            "ru": "Движение транспорта запрещено",
+            "vi": "Cấm xe cộ lưu thông"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "보행자 통행금지",
+            "uz": "Piyodalar o'tishi man etilgan",
+            "ru": "Движение пешеходов запрещено",
+            "vi": "Cấm người đi bộ"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "자전거 통행금지",
+            "uz": "Velosiped harakati man etilgan",
+            "ru": "Движение велосипедов запрещено",
+            "vi": "Cấm xe đạp"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "이륜차 통행금지",
+            "uz": "Mototsikl harakati man etilgan",
+            "ru": "Движение мотоциклов запрещено",
+            "vi": "Cấm xe máy"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "차량 통행금지 표지판입니다. 모든 차량의 통행이 금지됩니다.",
+        "uz": "Transport harakati man etilgan belgisi. Barcha transport vositalarining harakati taqiqlanadi.",
+        "ru": "Знак запрета движения транспорта. Запрещено движение всех транспортных средств.",
+        "vi": "Biển cấm xe cộ lưu thông. Tất cả phương tiện không được đi qua."
+      },
+      "category": "규제표지"
+    },
+    {
+      "id": "I017",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/KR_road_sign_104.svg/250px-KR_road_sign_104.svg.png",
+      "questionText": {
+        "ko": "이 표지판의 의미는?",
+        "uz": "Bu belgining ma'nosi?",
+        "ru": "Значение этого знака?",
+        "vi": "Ý nghĩa biển báo?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "합류 도로",
+            "uz": "Yo'llar qo'shilishi",
+            "ru": "Слияние дорог",
+            "vi": "Đường nhập"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "T자형 교차로",
+            "uz": "T shaklidagi choraha",
+            "ru": "Т-образный перекрёсток",
+            "vi": "Giao lộ chữ T"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "좌우 합류",
+            "uz": "Chap-o'ng qo'shilish",
+            "ru": "Слияние слева и справа",
+            "vi": "Nhập từ hai bên"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "도로 분기점",
+            "uz": "Yo'l ajralish joyi",
+            "ru": "Развилка дороги",
+            "vi": "Ngã rẽ"
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "T자형 교차로 주의 표지판입니다. 전방에 T자형 교차로가 있습니다.",
+        "uz": "T shaklidagi choraha haqida ogohlantirish. Oldinda T shaklidagi choraha bor.",
+        "ru": "Предупреждение о Т-образном перекрёстке впереди.",
+        "vi": "Cảnh báo giao lộ chữ T phía trước."
+      },
+      "category": "주의표지"
+    },
+    {
+      "id": "I018",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/KR_road_sign_301.svg/250px-KR_road_sign_301.svg.png",
+      "questionText": {
+        "ko": "이 표지판은 어떤 지시를 합니까?",
+        "uz": "Bu belgi qanday ko'rsatma beradi?",
+        "ru": "Какое указание даёт этот знак?",
+        "vi": "Biển này chỉ dẫn gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "직진",
+            "uz": "To'g'ri yurish",
+            "ru": "Прямо",
+            "vi": "Đi thẳng"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "우회전",
+            "uz": "O'ngga burilish",
+            "ru": "Поворот направо",
+            "vi": "Rẽ phải"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "좌회전",
+            "uz": "Chapga burilish",
+            "ru": "Поворот налево",
+            "vi": "Rẽ trái"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "유턴",
+            "uz": "U-burilish",
+            "ru": "Разворот",
+            "vi": "Quay đầu"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "직진 지시 표지판입니다. 직진으로만 이동할 수 있습니다.",
+        "uz": "To'g'ri yurish ko'rsatma belgisi. Faqat to'g'riga yurish mumkin.",
+        "ru": "Знак 'Прямо'. Разрешено движение только прямо.",
+        "vi": "Biển chỉ dẫn đi thẳng. Chỉ được đi thẳng."
+      },
+      "category": "지시표지"
+    },
+    {
+      "id": "I019",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/KR_road_sign_112.svg/250px-KR_road_sign_112.svg.png",
+      "questionText": {
+        "ko": "이 표지판은 무엇을 경고합니까?",
+        "uz": "Bu belgi nima haqida ogohlantiradi?",
+        "ru": "О чём предупреждает этот знак?",
+        "vi": "Biển này cảnh báo gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "터널",
+            "uz": "Tunnel",
+            "ru": "Тоннель",
+            "vi": "Đường hầm"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "다리",
+            "uz": "Ko'prik",
+            "ru": "Мост",
+            "vi": "Cầu"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "급경사",
+            "uz": "Keskin nishablik",
+            "ru": "Крутой уклон",
+            "vi": "Dốc đứng"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "도로공사",
+            "uz": "Yo'l qurilishi",
+            "ru": "Дорожные работы",
+            "vi": "Thi công đường"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "터널 주의 표지판입니다. 전방에 터널이 있으므로 전조등을 켜세요.",
+        "uz": "Tunnel haqida ogohlantirish. Oldinda tunnel bor, faralarni yoqing.",
+        "ru": "Предупреждение о тоннеле. Впереди тоннель — включите фары.",
+        "vi": "Cảnh báo đường hầm phía trước. Hãy bật đèn pha."
+      },
+      "category": "주의표지"
+    },
+    {
+      "id": "I020",
+      "type": "image",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/KR_road_sign_223.svg/250px-KR_road_sign_223.svg.png",
+      "questionText": {
+        "ko": "이 표지판의 뜻은?",
+        "uz": "Bu belgining ma'nosi?",
+        "ru": "Что означает этот знак?",
+        "vi": "Ý nghĩa biển báo?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "최고속도 제한",
+            "uz": "Maksimal tezlik chegarasi",
+            "ru": "Ограничение максимальной скорости",
+            "vi": "Giới hạn tốc độ tối đa"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "최저속도 제한",
+            "uz": "Minimal tezlik chegarasi",
+            "ru": "Ограничение минимальной скорости",
+            "vi": "Giới hạn tốc độ tối thiểu"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "권장 속도",
+            "uz": "Tavsiya etilgan tezlik",
+            "ru": "Рекомендованная скорость",
+            "vi": "Tốc độ khuyến nghị"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "속도 무제한",
+            "uz": "Cheklanmagan tezlik",
+            "ru": "Без ограничения скорости",
+            "vi": "Không giới hạn tốc độ"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "최고속도 제한 표지판입니다. 표시된 속도를 초과할 수 없습니다.",
+        "uz": "Maksimal tezlik chegarasi belgisi. Ko'rsatilgan tezlikdan oshish mumkin emas.",
+        "ru": "Знак ограничения максимальной скорости. Нельзя превышать указанную скорость.",
+        "vi": "Biển giới hạn tốc độ tối đa. Không được vượt quá tốc độ ghi trên biển."
+      },
+      "category": "규제표지"
+    },
+    {
+      "id": "V001",
+      "type": "video",
+      "videoUrl": "https://www.youtube.com/watch?v=NJdMDvjfyQ0",
+      "imageUrl": null,
+      "questionText": {
+        "ko": "도로에서 보행자가 갑자기 뛰어나올 때 올바른 대처 방법은?",
+        "uz": "Yo'lda piyoda to'satdan chiqib kelganda to'g'ri harakat qaysi?",
+        "ru": "Как правильно действовать, когда пешеход внезапно выбегает на дорогу?",
+        "vi": "Cách xử lý đúng khi người đi bộ đột ngột chạy ra đường?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "즉시 브레이크를 밟고 경적을 울린다",
+            "uz": "Darhol tormozni bosish va signal berish",
+            "ru": "Немедленно затормозить и подать сигнал",
+            "vi": "Phanh ngay và bấm còi"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "핸들을 급하게 꺾는다",
+            "uz": "Rulni keskin burish",
+            "ru": "Резко повернуть руль",
+            "vi": "Đánh lái gấp"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "경적만 울린다",
+            "uz": "Faqat signal berish",
+            "ru": "Только подать сигнал",
+            "vi": "Chỉ bấm còi"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "속도를 높여 피한다",
+            "uz": "Tezlikni oshirib qochish",
+            "ru": "Ускориться и объехать",
+            "vi": "Tăng tốc tránh"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "보행자가 갑자기 나타나면 즉시 브레이크를 밟고 경적을 울려 알려야 합니다.",
+        "uz": "Piyoda to'satdan chiqsa, darhol tormozni bosib signal berish kerak.",
+        "ru": "Если пешеход внезапно появился — немедленно тормозить и подать сигнал.",
+        "vi": "Khi người đi bộ đột ngột xuất hiện, phải phanh ngay và bấm còi."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "V002",
+      "type": "video",
+      "videoUrl": "https://www.youtube.com/watch?v=NJdMDvjfyQ0",
+      "imageUrl": null,
+      "questionText": {
+        "ko": "교차로에서 우회전할 때 가장 주의해야 할 것은?",
+        "uz": "Chorrahada o'ngga burilganda eng ko'p nimaga e'tibor berish kerak?",
+        "ru": "На что больше всего обращать внимание при правом повороте на перекрёстке?",
+        "vi": "Khi rẽ phải ở ngã tư, cần chú ý nhất điều gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "횡단보도의 보행자",
+            "uz": "Piyodalar o'tish joyidagi piyodalar",
+            "ru": "Пешеходы на переходе",
+            "vi": "Người đi bộ trên vạch sang"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "뒤따르는 차량",
+            "uz": "Orqadagi mashina",
+            "ru": "Машина позади",
+            "vi": "Xe phía sau"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "신호등 색상",
+            "uz": "Svetofor rangi",
+            "ru": "Цвет светофора",
+            "vi": "Màu đèn giao thông"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "도로 표면 상태",
+            "uz": "Yo'l yuzasi holati",
+            "ru": "Состояние дороги",
+            "vi": "Tình trạng mặt đường"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "우회전 시 횡단보도를 건너는 보행자를 가장 주의해야 합니다.",
+        "uz": "O'ngga burilganda piyodalar o'tish joyidagi piyodalarga eng ko'p e'tibor berish kerak.",
+        "ru": "При правом повороте нужно обращать особое внимание на пешеходов на переходе.",
+        "vi": "Khi rẽ phải cần chú ý nhất đến người đi bộ trên vạch sang đường."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "V003",
+      "type": "video",
+      "videoUrl": "https://www.youtube.com/watch?v=NJdMDvjfyQ0",
+      "imageUrl": null,
+      "questionText": {
+        "ko": "고속도로에서 앞차와의 안전거리는 어떻게 유지해야 합니까?",
+        "uz": "Avtomagistralda oldindagi mashina bilan xavfsiz masofani qanday saqlash kerak?",
+        "ru": "Как поддерживать безопасную дистанцию на автостраде?",
+        "vi": "Phải giữ khoảng cách an toàn trên cao tốc như thế nào?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "속도에 비례하여 충분한 거리를 유지한다",
+            "uz": "Tezlikka qarab yetarli masofani saqlash",
+            "ru": "Поддерживать дистанцию пропорционально скорости",
+            "vi": "Giữ khoảng cách tương ứng với tốc độ"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "항상 10미터를 유지한다",
+            "uz": "Doimo 10 metr saqlash",
+            "ru": "Всегда 10 метров",
+            "vi": "Luôn giữ 10m"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "앞차 바로 뒤에 따라간다",
+            "uz": "Oldindagi mashina orqasidan yurish",
+            "ru": "Ехать сразу за передней машиной",
+            "vi": "Bám sát xe phía trước"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차선을 자주 변경한다",
+            "uz": "Tez-tez yo'lak almashtiriladi",
+            "ru": "Часто менять полосу",
+            "vi": "Đổi làn thường xuyên"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "고속도로에서는 속도에 비례하여 안전거리를 유지해야 합니다. 100km/h일 때 약 100m입니다.",
+        "uz": "Avtomagistralda tezlikka qarab xavfsiz masofa saqlash kerak. 100 km/soatda taxminan 100 m.",
+        "ru": "На автостраде дистанция должна быть пропорциональна скорости. При 100 км/ч — около 100 м.",
+        "vi": "Trên cao tốc phải giữ khoảng cách tương ứng tốc độ. Ở 100km/h khoảng 100m."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "V004",
+      "type": "video",
+      "videoUrl": "https://www.youtube.com/watch?v=NJdMDvjfyQ0",
+      "imageUrl": null,
+      "questionText": {
+        "ko": "안개가 심한 날 운전 시 올바른 방법은?",
+        "uz": "Kuchli tuman bo'lgan kunda haydashning to'g'ri usuli?",
+        "ru": "Как правильно ехать в сильный туман?",
+        "vi": "Cách lái xe đúng khi sương mù dày đặc?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "안개등과 비상등을 켜고 서행한다",
+            "uz": "Tuman farasi va avariya chiroqlarini yoqib sekin yurish",
+            "ru": "Включить противотуманки и аварийку, ехать медленно",
+            "vi": "Bật đèn sương mù và đèn khẩn cấp, đi chậm"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "상향등을 켜고 빠르게 간다",
+            "uz": "Yuqori farni yoqib tez yurish",
+            "ru": "Включить дальний свет и ехать быстро",
+            "vi": "Bật đèn chiếu xa và đi nhanh"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "전조등을 끄고 간다",
+            "uz": "Faralarni o'chirib yurish",
+            "ru": "Выключить фары и ехать",
+            "vi": "Tắt đèn và lái"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "경적을 계속 울린다",
+            "uz": "Doimiy signal berish",
+            "ru": "Постоянно сигналить",
+            "vi": "Bấm còi liên tục"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "안개가 심할 때는 안개등과 비상등을 켜고 서행하며, 안전거리를 확보합니다.",
+        "uz": "Kuchli tumanda tuman farasi va avariya chiroqlarini yoqib, sekin yurib, xavfsiz masofa saqlash kerak.",
+        "ru": "В сильный туман включить противотуманные фары и аварийку, ехать медленно с увеличенной дистанцией.",
+        "vi": "Sương mù dày phải bật đèn sương mù và đèn khẩn cấp, đi chậm và giữ khoảng cách."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "V005",
+      "type": "video",
+      "videoUrl": "https://www.youtube.com/watch?v=NJdMDvjfyQ0",
+      "imageUrl": null,
+      "questionText": {
+        "ko": "좁은 도로에서 마주오는 차와 만났을 때 양보해야 하는 차는?",
+        "uz": "Tor yo'lda qarama-qarshi mashina bilan uchrashganda kim yo'l berishi kerak?",
+        "ru": "Кто должен уступить при встрече на узкой дороге?",
+        "vi": "Xe nào phải nhường khi gặp nhau trên đường hẹp?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "올라가는 차보다 내려가는 차",
+            "uz": "Ko'tarilayotgan mashinadan tushayotgan mashina",
+            "ru": "Спускающаяся машина уступает поднимающейся",
+            "vi": "Xe xuống dốc nhường xe lên dốc"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "큰 차가 작은 차에게",
+            "uz": "Katta mashina kichik mashinaga",
+            "ru": "Большая машина маленькой",
+            "vi": "Xe lớn nhường xe nhỏ"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "먼저 진입한 차",
+            "uz": "Avval kirgan mashina",
+            "ru": "Кто въехал первым",
+            "vi": "Xe vào trước"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "느린 차가 빠른 차에게",
+            "uz": "Sekin mashina tez mashinaga",
+            "ru": "Медленная машина быстрой",
+            "vi": "Xe chậm nhường xe nhanh"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "비탈길에서는 내려가는 차가 올라가는 차에게 양보해야 합니다.",
+        "uz": "Nishablikda tushayotgan mashina ko'tarilayotgan mashinaga yo'l berishi kerak.",
+        "ru": "На спуске спускающаяся машина должна уступить поднимающейся.",
+        "vi": "Trên dốc, xe đi xuống phải nhường xe đi lên."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T001",
+      "type": "text",
+      "questionText": {
+        "ko": "교통사고를 줄이기 위한 방법으로 가장 적절한 것은?",
+        "uz": "Yo‘l-transport hodisalarini kamaytirish uchun eng to‘g‘ri usul qaysi?",
+        "ru": "Какой способ является наиболее правильным для снижения дорожно-транспортных происшествий?",
+        "vi": "Phương pháp nào là phù hợp nhất để giảm tai nạn giao thông?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "제한속도를 초과하지 않는다.",
+            "uz": "Belgilangan tezlikdan oshmaydi.",
+            "ru": "Не превышать установленную скорость.",
+            "vi": "Không vượt quá tốc độ cho phép."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "신호를 무시하고 통과한다.",
+            "uz": "Svetofor signaliga e’tibor bermay o‘tadi.",
+            "ru": "Игнорировать сигналы светофора.",
+            "vi": "Phớt lờ tín hiệu đèn giao thông."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "앞차와의 거리를 좁힌다.",
+            "uz": "Oldingi mashina bilan masofani qisqartiradi.",
+            "ru": "Сократить дистанцию до впереди идущего автомобиля.",
+            "vi": "Rút ngắn khoảng cách với xe phía trước."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "졸음운전을 한다.",
+            "uz": "Uyquchan holda haydaydi.",
+            "ru": "Управлять автомобилем в сонном состоянии.",
+            "vi": "Lái xe trong trạng thái buồn ngủ."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "교통사고를 줄이려면 제한속도를 지키는 것이 가장 중요합니다.",
+        "uz": "Yo'l-transport hodisalarini kamaytirish uchun belgilangan tezlikni saqlash eng muhimdir.",
+        "ru": "Для снижения ДТП важнее всего соблюдать ограничение скорости.",
+        "vi": "Để giảm tai nạn giao thông, điều quan trọng nhất là tuân thủ giới hạn tốc độ."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T002",
+      "type": "text",
+      "questionText": {
+        "ko": "안전벨트를 착용해야 하는 이유는?",
+        "uz": "Nima sababdan xavfsizlik kamarini taqish kerak?",
+        "ru": "Почему необходимо пристегивать ремень безопасности?",
+        "vi": "Tại sao phải thắt dây an toàn?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "연료를 절약하기 위해",
+            "uz": "Yoqilg‘ini tejash uchun",
+            "ru": "Для экономии топлива",
+            "vi": "Để tiết kiệm nhiên liệu"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "사고 시 충격을 줄이기 위해",
+            "uz": "YTH vaqtida zarbani kamaytirish uchun",
+            "ru": "Чтобы уменьшить удар при аварии",
+            "vi": "Để giảm chấn thương khi tai nạn"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 높이기 위해",
+            "uz": "Tezlikni oshirish uchun",
+            "ru": "Для увеличения скорости",
+            "vi": "Để tăng tốc độ"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "타이어 마모를 줄이기 위해",
+            "uz": "Shina yeyilishini kamaytirish uchun",
+            "ru": "Для уменьшения износа шин",
+            "vi": "Để giảm mòn lốp"
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "안전벨트는 사고 시 충격을 줄여 탑승자를 보호합니다.",
+        "uz": "Xavfsizlik kamari YTH vaqtida zarba kuchini kamaytirib, yo'lovchilarni himoya qiladi.",
+        "ru": "Ремень безопасности снижает силу удара при аварии и защищает пассажиров.",
+        "vi": "Dây an toàn giảm lực va chạm khi tai nạn và bảo vệ hành khách."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T003",
+      "type": "text",
+      "questionText": {
+        "ko": "빗길에서 운전할 때 가장 올바른 방법은?",
+        "uz": "Yomg‘irli yo‘lda harakatlanayotganda eng to‘g‘ri usul qaysi?",
+        "ru": "Какой способ является наиболее правильным при движении по мокрой дороге?",
+        "vi": "Cách lái xe đúng nhất khi đi trên đường ướt là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "급제동을 한다.",
+            "uz": "Keskin tormoz beradi.",
+            "ru": "Резко тормозить.",
+            "vi": "Phanh gấp."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "속도를 줄이고 안전거리를 확보한다.",
+            "uz": "Tezlikni kamaytirib, xavfsiz masofani saqlaydi.",
+            "ru": "Снизить скорость и соблюдать безопасную дистанцию.",
+            "vi": "Giảm tốc độ và giữ khoảng cách an toàn."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "차선을 자주 변경한다.",
+            "uz": "Tez-tez yo‘l qatorini o‘zgartiradi.",
+            "ru": "Часто менять полосу движения.",
+            "vi": "Thường xuyên chuyển làn."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "급가속을 한다.",
+            "uz": "Keskin tezlashadi.",
+            "ru": "Резко ускоряться.",
+            "vi": "Tăng tốc đột ngột."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "빗길에서는 속도를 줄이고 안전거리를 확보해야 미끄러짐을 예방할 수 있습니다.",
+        "uz": "Yomg'irli yo'lda tezlikni kamaytirib, xavfsiz masofani saqlash sirpanishni oldini oladi.",
+        "ru": "На мокрой дороге снижение скорости и соблюдение дистанции предотвращают занос.",
+        "vi": "Trên đường ướt, giảm tốc và giữ khoảng cách an toàn giúp tránh trượt."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T004",
+      "type": "text",
+      "questionText": {
+        "ko": "안개가 낀 도로에서 운전할 때 적절한 조치는?",
+        "uz": "Tuman tushgan yo‘lda harakatlanayotganda to‘g‘ri chora qaysi?",
+        "ru": "Какое действие следует предпринять при движении в тумане?",
+        "vi": "Biện pháp đúng khi lái xe trong sương mù là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "상향등을 켠다.",
+            "uz": "Uzoq yorug‘lik chirog‘ini yoqadi.",
+            "ru": "Включить дальний свет.",
+            "vi": "Bật đèn pha xa."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc độ."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "감속하고 안개등을 사용한다.",
+            "uz": "Tezlikni kamaytirib, tuman chirog‘ini yoqadi.",
+            "ru": "Снизить скорость и использовать противотуманные фары.",
+            "vi": "Giảm tốc và bật đèn sương mù."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차간거리를 줄인다.",
+            "uz": "Mashinalar orasidagi masofani qisqartiradi.",
+            "ru": "Сократить дистанцию между автомобилями.",
+            "vi": "Rút ngắn khoảng cách giữa các xe."
+          }
+        }
+      ],
+      "correctAnswerId": "C",
+      "explanation": {
+        "ko": "안개 속에서는 감속하고 안개등을 사용해야 안전합니다. 상향등은 시야를 더 나쁘게 합니다.",
+        "uz": "Tumanda tezlikni kamaytirib, tuman chirog'ini yoqish kerak. Uzoq chiroq ko'rishni yomonlashtiradi.",
+        "ru": "В тумане нужно снизить скорость и включить противотуманные фары. Дальний свет ухудшает видимость.",
+        "vi": "Trong sương mù cần giảm tốc và bật đèn sương mù. Đèn pha xa làm giảm tầm nhìn."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T005",
+      "type": "text",
+      "questionText": {
+        "ko": "교차로에서 좌회전할 때 가장 중요한 것은?",
+        "uz": "Chorraha kesishmasida chapga burilganda eng muhim narsa nima?",
+        "ru": "Что наиболее важно при левом повороте на перекрестке?",
+        "vi": "Điều quan trọng nhất khi rẽ trái tại ngã tư là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "속도를 최대한 높인다.",
+            "uz": "Tezlikni maksimal oshiradi.",
+            "ru": "Максимально увеличить скорость.",
+            "vi": "Tăng tốc tối đa."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "보행자와 마주 오는 차량을 확인한다.",
+            "uz": "Piyodalar va qarama-qarshi kelayotgan transportni tekshiradi.",
+            "ru": "Проверить пешеходов и встречные автомобили.",
+            "vi": "Kiểm tra người đi bộ và xe ngược chiều."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "경적을 계속 울린다.",
+            "uz": "Signalni doimiy chaladi.",
+            "ru": "Постоянно сигналить.",
+            "vi": "Liên tục bấm còi."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차선을 무시한다.",
+            "uz": "Yo‘l qatoriga e’tibor bermaydi.",
+            "ru": "Игнорировать разметку.",
+            "vi": "Bỏ qua làn đường."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "교차로에서 좌회전 시 보행자와 마주 오는 차량을 반드시 확인해야 합니다.",
+        "uz": "Chorrahada chapga burilganda piyodalar va qarama-qarshi transportni albatta tekshirish kerak.",
+        "ru": "При левом повороте на перекрёстке обязательно проверить пешеходов и встречный транспорт.",
+        "vi": "Khi rẽ trái tại ngã tư, nhất định phải kiểm tra người đi bộ và xe ngược chiều."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T006",
+      "type": "text",
+      "questionText": {
+        "ko": "고속도로에서 안전거리를 유지해야 하는 이유는?",
+        "uz": "Avtomagistralda xavfsiz masofani saqlash sababi nima?",
+        "ru": "Почему необходимо соблюдать дистанцию на автомагистрали?",
+        "vi": "Tại sao cần giữ khoảng cách an toàn trên đường cao tốc?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "연료 절약을 위해",
+            "uz": "Yoqilg‘i tejash uchun",
+            "ru": "Для экономии топлива",
+            "vi": "Để tiết kiệm nhiên liệu"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "사고 예방을 위해",
+            "uz": "Baxtsiz hodisani oldini olish uchun",
+            "ru": "Для предотвращения аварий",
+            "vi": "Để phòng tránh tai nạn"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도 증가를 위해",
+            "uz": "Tezlikni oshirish uchun",
+            "ru": "Для увеличения скорости",
+            "vi": "Để tăng tốc độ"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차선 변경을 쉽게 하기 위해",
+            "uz": "Yo‘l qatorini oson o‘zgartirish uchun",
+            "ru": "Чтобы легче менять полосу",
+            "vi": "Để dễ chuyển làn"
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "고속도로에서 안전거리를 유지하면 급정거 시 충돌을 예방할 수 있습니다.",
+        "uz": "Avtomagistralda xavfsiz masofani saqlash to'satdan to'xtaganda to'qnashuvni oldini oladi.",
+        "ru": "Соблюдение дистанции на автомагистрали предотвращает столкновения при экстренном торможении.",
+        "vi": "Giữ khoảng cách an toàn trên cao tốc giúp tránh va chạm khi phanh gấp."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T007",
+      "type": "text",
+      "questionText": {
+        "ko": "음주운전의 위험성으로 옳은 것은?",
+        "uz": "Mast holda haydashning xavfi nimada?",
+        "ru": "Какова опасность управления автомобилем в состоянии опьянения?",
+        "vi": "Nguy hiểm của việc lái xe khi say rượu là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "판단력이 저하된다.",
+            "uz": "Qaror qabul qilish qobiliyati pasayadi.",
+            "ru": "Снижается способность к принятию решений.",
+            "vi": "Khả năng phán đoán giảm."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "연료 소비가 줄어든다.",
+            "uz": "Yoqilg‘i sarfi kamayadi.",
+            "ru": "Снижается расход топлива.",
+            "vi": "Giảm tiêu hao nhiên liệu."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "차량 수명이 늘어난다.",
+            "uz": "Mashina xizmat muddati uzayadi.",
+            "ru": "Увеличивается срок службы автомобиля.",
+            "vi": "Tăng tuổi thọ xe."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "타이어 마모가 줄어든다.",
+            "uz": "Shina yeyilishi kamayadi.",
+            "ru": "Уменьшается износ шин.",
+            "vi": "Giảm mòn lốp."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "음주운전은 판단력과 반응 속도를 저하시켜 사고 위험을 크게 높입니다.",
+        "uz": "Mast holda haydash qaror qabul qilish va reaksiya tezligini pasaytiradi, halokat xavfini oshiradi.",
+        "ru": "Вождение в нетрезвом состоянии снижает способность к принятию решений и увеличивает риск аварии.",
+        "vi": "Lái xe khi say rượu làm giảm khả năng phán đoán và tăng nguy cơ tai nạn."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T008",
+      "type": "text",
+      "questionText": {
+        "ko": "차선 변경 시 가장 먼저 해야 할 것은?",
+        "uz": "Yo‘l qatorini o‘zgartirganda birinchi nima qilish kerak?",
+        "ru": "Что следует сделать в первую очередь при смене полосы движения?",
+        "vi": "Điều đầu tiên cần làm khi chuyển làn là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "속도를 급히 높인다.",
+            "uz": "Tezlikni keskin oshiradi.",
+            "ru": "Резко увеличить скорость.",
+            "vi": "Tăng tốc đột ngột."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "방향지시등을 켠다.",
+            "uz": "Burilish chirog‘ini yoqadi.",
+            "ru": "Включить указатель поворота.",
+            "vi": "Bật đèn xi nhan."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "경적을 울린다.",
+            "uz": "Signal chaladi.",
+            "ru": "Подать звуковой сигнал.",
+            "vi": "Bấm còi."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "브레이크를 밟는다.",
+            "uz": "Tormoz bosadi.",
+            "ru": "Нажать на тормоз.",
+            "vi": "Đạp phanh."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "차선 변경 시 반드시 방향지시등을 먼저 켜서 다른 운전자에게 알려야 합니다.",
+        "uz": "Yo'l qatorini o'zgartirishda albatta burilish chirog'ini yoqib, boshqa haydovchilarga xabar berish kerak.",
+        "ru": "При смене полосы обязательно сначала включить указатель поворота, чтобы предупредить других водителей.",
+        "vi": "Khi chuyển làn nhất định phải bật xi nhan trước để thông báo cho các tài xế khác."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T009",
+      "type": "text",
+      "questionText": {
+        "ko": "내리막길에서 운전할 때 적절한 방법은?",
+        "uz": "Pastga tushish yo‘lida harakatlanayotganda to‘g‘ri usul qaysi?",
+        "ru": "Как правильно двигаться на спуске?",
+        "vi": "Cách lái xe đúng khi xuống dốc là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "기어를 중립에 둔다.",
+            "uz": "Uzatmani neytralga qo‘yadi.",
+            "ru": "Перевести коробку передач в нейтраль.",
+            "vi": "Chuyển về số N."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "엔진 브레이크를 사용한다.",
+            "uz": "Dvigatel tormozidan foydalanadi.",
+            "ru": "Использовать торможение двигателем.",
+            "vi": "Sử dụng phanh động cơ."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 계속 높인다.",
+            "uz": "Tezlikni doim oshiradi.",
+            "ru": "Постоянно увеличивать скорость.",
+            "vi": "Liên tục tăng tốc."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "시동을 끈다.",
+            "uz": "Dvigatelni o‘chiradi.",
+            "ru": "Выключить двигатель.",
+            "vi": "Tắt động cơ."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "내리막길에서는 엔진 브레이크를 사용하여 속도를 조절하는 것이 안전합니다.",
+        "uz": "Pastga tushishda dvigatel tormozidan foydalanib tezlikni boshqarish xavfsizdir.",
+        "ru": "На спуске безопасно использовать торможение двигателем для контроля скорости.",
+        "vi": "Khi xuống dốc, sử dụng phanh động cơ để kiểm soát tốc độ là an toàn nhất."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T010",
+      "type": "text",
+      "questionText": {
+        "ko": "야간 운전 시 주의사항으로 옳은 것은?",
+        "uz": "Tungi harakatlanishda to‘g‘ri ehtiyot chorasi qaysi?",
+        "ru": "Что является правильной мерой предосторожности при ночном вождении?",
+        "vi": "Biện pháp đúng khi lái xe ban đêm là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "전조등을 끈다.",
+            "uz": "Faralarni o‘chiradi.",
+            "ru": "Выключить фары.",
+            "vi": "Tắt đèn pha."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "속도를 낮춘다.",
+            "uz": "Tezlikni kamaytiradi.",
+            "ru": "Снизить скорость.",
+            "vi": "Giảm tốc độ."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "차간거리를 줄인다.",
+            "uz": "Masofani qisqartiradi.",
+            "ru": "Сократить дистанцию.",
+            "vi": "Rút ngắn khoảng cách."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "계속 상향등을 사용한다.",
+            "uz": "Doimiy uzoq chiroqni ishlatadi.",
+            "ru": "Постоянно использовать дальний свет.",
+            "vi": "Luôn bật đèn pha xa."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "야간에는 시야가 좁아지므로 속도를 낮추고 주의해야 합니다.",
+        "uz": "Tunda ko'rish maydoni torayadi, shuning uchun tezlikni kamaytirib, ehtiyot bo'lish kerak.",
+        "ru": "Ночью видимость снижается, поэтому нужно уменьшить скорость и быть внимательным.",
+        "vi": "Ban đêm tầm nhìn hạn chế nên cần giảm tốc và chú ý quan sát."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T011",
+      "type": "text",
+      "questionText": {
+        "ko": "터널에 진입할 때 가장 먼저 해야 할 것은?",
+        "uz": "Tunnelga kirishda birinchi nima qilish kerak?",
+        "ru": "Что следует сделать в первую очередь при въезде в тоннель?",
+        "vi": "Điều đầu tiên cần làm khi vào đường hầm là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "전조등을 켠다.",
+            "uz": "Faralarni yoqadi.",
+            "ru": "Включить фары.",
+            "vi": "Bật đèn pha."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "경적을 울린다.",
+            "uz": "Signal chaladi.",
+            "ru": "Подать звуковой сигнал.",
+            "vi": "Bấm còi."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "창문을 연다.",
+            "uz": "Derazani ochadi.",
+            "ru": "Открыть окно.",
+            "vi": "Mở cửa sổ."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "터널에 진입할 때는 전조등을 켜서 앞을 밝히고 다른 차량에게 자신을 알려야 합니다.",
+        "uz": "Tunnelga kirishda faralarni yoqib, yo'lni yoritish va boshqa transport vositalariga o'zini ko'rsatish kerak.",
+        "ru": "При въезде в тоннель нужно включить фары для освещения дороги и обозначения себя.",
+        "vi": "Khi vào đường hầm cần bật đèn pha để chiếu sáng và để các xe khác nhìn thấy mình."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T012",
+      "type": "text",
+      "questionText": {
+        "ko": "횡단보도 앞에서는 어떻게 해야 하는가?",
+        "uz": "Piyodalar o‘tish joyi oldida qanday harakat qilish kerak?",
+        "ru": "Как следует действовать перед пешеходным переходом?",
+        "vi": "Cần làm gì trước vạch qua đường dành cho người đi bộ?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "일시 정지하거나 감속한다.",
+            "uz": "To‘xtaydi yoki tezlikni kamaytiradi.",
+            "ru": "Остановиться или снизить скорость.",
+            "vi": "Dừng lại hoặc giảm tốc."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "경적을 울리며 통과한다.",
+            "uz": "Signal chalib o‘tadi.",
+            "ru": "Проехать, сигналя.",
+            "vi": "Đi qua và bấm còi."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "보행자를 무시한다.",
+            "uz": "Piyodalarni e’tiborsiz qoldiradi.",
+            "ru": "Игнорировать пешеходов.",
+            "vi": "Phớt lờ người đi bộ."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "횡단보도 앞에서는 보행자의 안전을 위해 일시 정지하거나 감속해야 합니다.",
+        "uz": "Piyodalar o'tish joyi oldida piyodalar xavfsizligi uchun to'xtash yoki tezlikni kamaytirish kerak.",
+        "ru": "Перед пешеходным переходом необходимо остановиться или снизить скорость для безопасности пешеходов.",
+        "vi": "Trước vạch qua đường phải dừng lại hoặc giảm tốc để đảm bảo an toàn cho người đi bộ."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T013",
+      "type": "text",
+      "questionText": {
+        "ko": "차량 타이어 공기압이 부족하면 어떤 문제가 발생하는가?",
+        "uz": "Shina bosimi past bo‘lsa qanday muammo yuz beradi?",
+        "ru": "Какая проблема возникает при недостаточном давлении в шинах?",
+        "vi": "Vấn đề gì xảy ra khi áp suất lốp thấp?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "연비가 향상된다.",
+            "uz": "Yoqilg‘i tejamkorligi oshadi.",
+            "ru": "Улучшается расход топлива.",
+            "vi": "Tiết kiệm nhiên liệu hơn."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "제동거리가 길어진다.",
+            "uz": "Tormoz masofasi uzayadi.",
+            "ru": "Увеличивается тормозной путь.",
+            "vi": "Quãng đường phanh dài hơn."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도가 증가한다.",
+            "uz": "Tezlik oshadi.",
+            "ru": "Скорость увеличивается.",
+            "vi": "Tốc độ tăng."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "엔진 소음이 줄어든다.",
+            "uz": "Dvigatel shovqini kamayadi.",
+            "ru": "Снижается шум двигателя.",
+            "vi": "Giảm tiếng ồn động cơ."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "타이어 공기압이 부족하면 제동거리가 길어지고 타이어 마모가 빨라집니다.",
+        "uz": "Shina bosimi past bo'lsa tormoz masofasi uzayadi va shina tezroq yeyiladi.",
+        "ru": "При недостаточном давлении в шинах увеличивается тормозной путь и ускоряется износ шин.",
+        "vi": "Khi áp suất lốp thấp, quãng đường phanh dài hơn và lốp mòn nhanh hơn."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T014",
+      "type": "text",
+      "questionText": {
+        "ko": "차량이 미끄러질 때 적절한 조치는?",
+        "uz": "Avtomobil sirg‘alganda to‘g‘ri chora qaysi?",
+        "ru": "Какое действие следует предпринять при заносе автомобиля?",
+        "vi": "Cần làm gì khi xe bị trượt?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "급제동을 한다.",
+            "uz": "Keskin tormoz beradi.",
+            "ru": "Резко тормозить.",
+            "vi": "Phanh gấp."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "핸들을 미끄러지는 방향으로 조정한다.",
+            "uz": "Rulni sirg‘alayotgan tomonga buradi.",
+            "ru": "Повернуть руль в сторону заноса.",
+            "vi": "Đánh lái theo hướng trượt."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "시동을 끈다.",
+            "uz": "Dvigatelni o‘chiradi.",
+            "ru": "Выключить двигатель.",
+            "vi": "Tắt động cơ."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "차량이 미끄러질 때는 핸들을 미끄러지는 방향으로 조정하여 통제력을 회복합니다.",
+        "uz": "Mashina sirg'alganda rulni sirg'alayotgan tomonga burib, boshqaruvni tiklash kerak.",
+        "ru": "При заносе нужно поворачивать руль в сторону заноса для восстановления контроля.",
+        "vi": "Khi xe trượt, cần đánh lái theo hướng trượt để lấy lại quyền kiểm soát."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T015",
+      "type": "text",
+      "questionText": {
+        "ko": "어린이 보호구역에서의 올바른 운전 방법은?",
+        "uz": "Bolalar himoya hududida to‘g‘ri haydash usuli qaysi?",
+        "ru": "Как правильно управлять автомобилем в зоне защиты детей?",
+        "vi": "Cách lái xe đúng trong khu vực bảo vệ trẻ em là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "제한속도를 초과한다.",
+            "uz": "Belgilangan tezlikdan oshadi.",
+            "ru": "Превышать установленную скорость.",
+            "vi": "Vượt quá tốc độ cho phép."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "주의 깊게 감속 운전한다.",
+            "uz": "Ehtiyotkorlik bilan tezlikni kamaytirib harakatlanadi.",
+            "ru": "Двигаться осторожно, снижая скорость.",
+            "vi": "Lái xe cẩn thận và giảm tốc."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "경적을 계속 울린다.",
+            "uz": "Doimiy signal chaladi.",
+            "ru": "Постоянно сигналить.",
+            "vi": "Liên tục bấm còi."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차간거리를 줄인다.",
+            "uz": "Masofani qisqartiradi.",
+            "ru": "Сократить дистанцию.",
+            "vi": "Rút ngắn khoảng cách."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "어린이 보호구역에서는 어린이가 갑자기 나올 수 있으므로 주의 깊게 감속 운전해야 합니다.",
+        "uz": "Bolalar himoya hududida bolalar to'satdan chiqishi mumkin, shuning uchun ehtiyotkorlik bilan sekin yurish kerak.",
+        "ru": "В зоне защиты детей дети могут внезапно выбежать, поэтому нужно ехать медленно и осторожно.",
+        "vi": "Trong khu vực bảo vệ trẻ em, trẻ có thể bất ngờ chạy ra nên cần lái chậm và cẩn thận."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T016",
+      "type": "text",
+      "questionText": {
+        "ko": "고속 주행 중 타이어가 펑크 났을 때 올바른 조치는?",
+        "uz": "Yuqori tezlikda harakatlanayotganda shina yorilib ketsa, to‘g‘ri chora qaysi?",
+        "ru": "Как правильно действовать при проколе шины на высокой скорости?",
+        "vi": "Cần làm gì đúng khi bị nổ lốp lúc đang chạy tốc độ cao?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "급제동을 한다.",
+            "uz": "Keskin tormoz beradi.",
+            "ru": "Резко тормозить.",
+            "vi": "Phanh gấp."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "핸들을 단단히 잡고 서서히 감속한다.",
+            "uz": "Rulni mahkam ushlab, asta-sekin tezlikni kamaytiradi.",
+            "ru": "Крепко держать руль и постепенно снижать скорость.",
+            "vi": "Giữ chặt vô lăng và giảm tốc từ từ."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "기어를 중립에 둔다.",
+            "uz": "Uzatmani neytralga qo‘yadi.",
+            "ru": "Перевести коробку передач в нейтраль.",
+            "vi": "Chuyển về số N."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "시동을 끈다.",
+            "uz": "Dvigatelni o‘chiradi.",
+            "ru": "Выключить двигатель.",
+            "vi": "Tắt động cơ."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "고속 주행 중 타이어 펑크 시 핸들을 꽉 잡고 서서히 감속하는 것이 가장 안전합니다.",
+        "uz": "Yuqori tezlikda shina yorilib ketsa, rulni mahkam ushlab, asta-sekin tezlikni kamaytirish eng xavfsizdir.",
+        "ru": "При проколе шины на высокой скорости наиболее безопасно крепко держать руль и постепенно снижать скорость.",
+        "vi": "Khi nổ lốp ở tốc độ cao, an toàn nhất là giữ chặt vô lăng và giảm tốc từ từ."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T017",
+      "type": "text",
+      "questionText": {
+        "ko": "눈길에서 운전할 때 가장 적절한 방법은?",
+        "uz": "Qorli yo‘lda haydashda eng to‘g‘ri usul qaysi?",
+        "ru": "Какой способ наиболее правильный при движении по заснеженной дороге?",
+        "vi": "Cách lái xe đúng nhất trên đường tuyết là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "급가속과 급제동을 한다.",
+            "uz": "Keskin tezlashadi va keskin tormoz beradi.",
+            "ru": "Резко ускоряться и тормозить.",
+            "vi": "Tăng tốc và phanh gấp."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "저속으로 부드럽게 운전한다.",
+            "uz": "Past tezlikda muloyim haydaydi.",
+            "ru": "Двигаться медленно и плавно.",
+            "vi": "Lái chậm và nhẹ nhàng."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "차간거리를 줄인다.",
+            "uz": "Masofani qisqartiradi.",
+            "ru": "Сократить дистанцию.",
+            "vi": "Rút ngắn khoảng cách."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "상향등을 계속 사용한다.",
+            "uz": "Doimiy uzoq chiroqni ishlatadi.",
+            "ru": "Постоянно использовать дальний свет.",
+            "vi": "Luôn bật đèn pha xa."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "눈길에서는 저속으로 부드럽게 운전하여 미끄러짐을 예방해야 합니다.",
+        "uz": "Qorli yo'lda past tezlikda muloyim haydab, sirpanishni oldini olish kerak.",
+        "ru": "На заснеженной дороге нужно ехать медленно и плавно, чтобы избежать заноса.",
+        "vi": "Trên đường tuyết cần lái chậm và nhẹ nhàng để tránh trượt."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T018",
+      "type": "text",
+      "questionText": {
+        "ko": "교통신호가 황색일 때의 올바른 행동은?",
+        "uz": "Svetofor sariq chiroq yoqqanda to‘g‘ri harakat qaysi?",
+        "ru": "Как правильно действовать при желтом сигнале светофора?",
+        "vi": "Cách xử lý đúng khi đèn vàng bật là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "속도를 높여 통과한다.",
+            "uz": "Tezlikni oshirib o‘tadi.",
+            "ru": "Увеличить скорость и проехать.",
+            "vi": "Tăng tốc để vượt qua."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "정지선 전에 정지할 준비를 한다.",
+            "uz": "To‘xtash chizig‘i oldida to‘xtashga tayyorlanadi.",
+            "ru": "Подготовиться к остановке перед стоп-линией.",
+            "vi": "Chuẩn bị dừng trước vạch dừng."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "경적을 울린다.",
+            "uz": "Signal chaladi.",
+            "ru": "Подать звуковой сигнал.",
+            "vi": "Bấm còi."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차선을 변경한다.",
+            "uz": "Yo‘l qatorini o‘zgartiradi.",
+            "ru": "Сменить полосу движения.",
+            "vi": "Chuyển làn."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "황색 신호일 때는 정지선 전에 안전하게 정지할 준비를 해야 합니다.",
+        "uz": "Sariq chiroqda to'xtash chizig'i oldida xavfsiz to'xtashga tayyorlanish kerak.",
+        "ru": "При жёлтом сигнале нужно подготовиться к безопасной остановке перед стоп-линией.",
+        "vi": "Khi đèn vàng, cần chuẩn bị dừng an toàn trước vạch dừng."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T019",
+      "type": "text",
+      "questionText": {
+        "ko": "브레이크가 작동하지 않을 때의 조치는?",
+        "uz": "Tormoz ishlamay qolganda qanday chora ko‘riladi?",
+        "ru": "Что делать, если тормоза отказали?",
+        "vi": "Cần làm gì khi phanh không hoạt động?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "기어를 낮추고 엔진 브레이크를 사용한다.",
+            "uz": "Past uzatmaga o‘tib, dvigatel tormozidan foydalanadi.",
+            "ru": "Переключиться на пониженную передачу и использовать торможение двигателем.",
+            "vi": "Về số thấp và sử dụng phanh động cơ."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "시동을 끈다.",
+            "uz": "Dvigatelni o‘chiradi.",
+            "ru": "Выключить двигатель.",
+            "vi": "Tắt động cơ."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "핸들을 놓는다.",
+            "uz": "Rulni qo‘yib yuboradi.",
+            "ru": "Отпустить руль.",
+            "vi": "Buông vô lăng."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "브레이크 고장 시 기어를 낮추고 엔진 브레이크로 감속하는 것이 올바른 대처입니다.",
+        "uz": "Tormoz ishlamay qolsa, past uzatmaga o'tib, dvigatel tormozi bilan tezlikni kamaytirish to'g'ri choradir.",
+        "ru": "При отказе тормозов нужно переключиться на пониженную передачу и тормозить двигателем.",
+        "vi": "Khi phanh hỏng, cần về số thấp và sử dụng phanh động cơ để giảm tốc."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T020",
+      "type": "text",
+      "questionText": {
+        "ko": "비상등은 언제 사용해야 하는가?",
+        "uz": "Avariya chiroqlari qachon ishlatiladi?",
+        "ru": "Когда следует использовать аварийную сигнализацию?",
+        "vi": "Khi nào nên sử dụng đèn cảnh báo nguy hiểm?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "정상 주행 중",
+            "uz": "Oddiy harakat vaqtida",
+            "ru": "Во время обычного движения",
+            "vi": "Khi lái xe bình thường"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "비상 상황 발생 시",
+            "uz": "Favqulodda holat yuz berganda",
+            "ru": "При возникновении чрезвычайной ситуации",
+            "vi": "Khi xảy ra tình huống khẩn cấp"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 높일 때",
+            "uz": "Tezlikni oshirganda",
+            "ru": "При увеличении скорости",
+            "vi": "Khi tăng tốc"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차선 변경 시 항상",
+            "uz": "Har doim yo‘l qatorini o‘zgartirganda",
+            "ru": "Всегда при смене полосы",
+            "vi": "Luôn khi chuyển làn"
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "비상등은 차량 고장이나 비상 상황 발생 시 다른 차량에게 위험을 알리기 위해 사용합니다.",
+        "uz": "Avariya chiroqlari mashina nosozligi yoki favqulodda vaziyatlarda boshqa transportga xavfni bildirish uchun ishlatiladi.",
+        "ru": "Аварийная сигнализация используется для предупреждения других водителей о поломке или аварийной ситуации.",
+        "vi": "Đèn cảnh báo nguy hiểm dùng để thông báo cho các xe khác khi xe hỏng hoặc khẩn cấp."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T021",
+      "type": "text",
+      "questionText": {
+        "ko": "교차로에서 우회전할 때 올바른 방법은?",
+        "uz": "Chorraha kesishmasida o‘ngga burilganda to‘g‘ri usul qaysi?",
+        "ru": "Как правильно выполнять правый поворот на перекрестке?",
+        "vi": "Cách rẽ phải đúng tại ngã tư là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "보행자를 확인하지 않는다.",
+            "uz": "Piyodalarni tekshirmaydi.",
+            "ru": "Не проверять пешеходов.",
+            "vi": "Không kiểm tra người đi bộ."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "감속하고 보행자를 확인한다.",
+            "uz": "Tezlikni kamaytirib, piyodalarni tekshiradi.",
+            "ru": "Снизить скорость и проверить пешеходов.",
+            "vi": "Giảm tốc và kiểm tra người đi bộ."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "경적을 울리며 빠르게 돈다.",
+            "uz": "Signal chalib tez buriladi.",
+            "ru": "Быстро повернуть, сигналя.",
+            "vi": "Rẽ nhanh và bấm còi."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "교차로에서 우회전할 때는 감속하고 횡단보도의 보행자를 반드시 확인해야 합니다.",
+        "uz": "Chorrahada o'ngga burilganda tezlikni kamaytirib, piyodalar o'tish joyidagi piyodalarni tekshirish kerak.",
+        "ru": "При правом повороте на перекрёстке нужно снизить скорость и проверить пешеходов на переходе.",
+        "vi": "Khi rẽ phải tại ngã tư, cần giảm tốc và kiểm tra người đi bộ trên vạch qua đường."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T022",
+      "type": "text",
+      "questionText": {
+        "ko": "고속도로에서 고장이 났을 때 해야 할 일은?",
+        "uz": "Avtomagistralda nosozlik yuz bersa nima qilish kerak?",
+        "ru": "Что следует сделать при поломке на автомагистрали?",
+        "vi": "Cần làm gì khi xe hỏng trên đường cao tốc?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "차 안에 그대로 머문다.",
+            "uz": "Mashina ichida qoladi.",
+            "ru": "Оставаться внутри автомобиля.",
+            "vi": "Ở lại trong xe."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "비상등을 켜고 안전지대로 이동한다.",
+            "uz": "Avariya chiroqlarini yoqib, xavfsiz joyga o‘tadi.",
+            "ru": "Включить аварийную сигнализацию и переместиться в безопасное место.",
+            "vi": "Bật đèn cảnh báo và di chuyển đến nơi an toàn."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "차로 한가운데 정차한다.",
+            "uz": "Yo‘l o‘rtasida to‘xtaydi.",
+            "ru": "Остановиться посреди полосы.",
+            "vi": "Dừng giữa làn đường."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "경적을 계속 울린다.",
+            "uz": "Doimiy signal chaladi.",
+            "ru": "Постоянно сигналить.",
+            "vi": "Liên tục bấm còi."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "고속도로에서 고장 시 비상등을 켜고 안전지대로 이동하여 2차 사고를 예방합니다.",
+        "uz": "Avtomagistralda nosozlikda avariya chiroqlarini yoqib, xavfsiz joyga o'tib, ikkinchi halokatni oldini olish kerak.",
+        "ru": "При поломке на автомагистрали нужно включить аварийку и переместиться в безопасное место для предотвращения вторичной аварии.",
+        "vi": "Khi xe hỏng trên cao tốc, cần bật đèn cảnh báo và di chuyển đến nơi an toàn để tránh tai nạn thứ cấp."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T023",
+      "type": "text",
+      "questionText": {
+        "ko": "운전 중 휴대전화를 사용하는 것은 왜 위험한가?",
+        "uz": "Haydash vaqtida telefon ishlatish nima uchun xavfli?",
+        "ru": "Почему использование телефона во время вождения опасно?",
+        "vi": "Tại sao sử dụng điện thoại khi lái xe lại nguy hiểm?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "주의력이 분산된다.",
+            "uz": "Diqqat chalg‘iydi.",
+            "ru": "Отвлекается внимание.",
+            "vi": "Bị phân tâm."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "연비가 나빠진다.",
+            "uz": "Yoqilg‘i sarfi yomonlashadi.",
+            "ru": "Ухудшается расход топлива.",
+            "vi": "Tiêu hao nhiên liệu nhiều hơn."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "타이어가 빨리 마모된다.",
+            "uz": "Shinalar tez yeyiladi.",
+            "ru": "Быстрее изнашиваются шины.",
+            "vi": "Lốp mòn nhanh hơn."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "엔진 온도가 올라간다.",
+            "uz": "Dvigatel harorati oshadi.",
+            "ru": "Повышается температура двигателя.",
+            "vi": "Nhiệt độ động cơ tăng."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "운전 중 휴대전화를 사용하면 주의력이 분산되어 사고 위험이 크게 증가합니다.",
+        "uz": "Haydash vaqtida telefon ishlatish diqqatni chalg'itadi va halokat xavfini keskin oshiradi.",
+        "ru": "Использование телефона во время вождения отвлекает внимание и значительно повышает риск аварии.",
+        "vi": "Sử dụng điện thoại khi lái xe làm mất tập trung và tăng đáng kể nguy cơ tai nạn."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T024",
+      "type": "text",
+      "questionText": {
+        "ko": "차량 점검 시 가장 중요한 것은?",
+        "uz": "Avtomobilni tekshirishda eng muhim narsa nima?",
+        "ru": "Что наиболее важно при проверке автомобиля?",
+        "vi": "Điều quan trọng nhất khi kiểm tra xe là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "외관만 확인한다.",
+            "uz": "Faqat tashqi ko‘rinishini tekshiradi.",
+            "ru": "Проверить только внешний вид.",
+            "vi": "Chỉ kiểm tra bên ngoài."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "브레이크와 타이어 상태를 확인한다.",
+            "uz": "Tormoz va shinalar holatini tekshiradi.",
+            "ru": "Проверить состояние тормозов и шин.",
+            "vi": "Kiểm tra phanh và lốp."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "경적만 점검한다.",
+            "uz": "Faqat signalni tekshiradi.",
+            "ru": "Проверить только сигнал.",
+            "vi": "Chỉ kiểm tra còi."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "라디오 작동 여부를 확인한다.",
+            "uz": "Radio ishlashini tekshiradi.",
+            "ru": "Проверить работу радио.",
+            "vi": "Kiểm tra radio."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "차량 점검 시 브레이크와 타이어 상태를 확인하는 것이 안전 운행에 가장 중요합니다.",
+        "uz": "Avtomobilni tekshirishda tormoz va shinalar holatini tekshirish xavfsiz harakat uchun eng muhimdir.",
+        "ru": "При проверке автомобиля наиболее важно проверить состояние тормозов и шин для безопасной эксплуатации.",
+        "vi": "Khi kiểm tra xe, điều quan trọng nhất là kiểm tra phanh và lốp để đảm bảo vận hành an toàn."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T025",
+      "type": "text",
+      "questionText": {
+        "ko": "신호등이 없는 교차로에서는 어떻게 해야 하는가?",
+        "uz": "Svetoforsiz chorrahada qanday harakat qilish kerak?",
+        "ru": "Как следует действовать на перекрестке без светофора?",
+        "vi": "Cần làm gì tại ngã tư không có đèn tín hiệu?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "일시 정지 후 주변을 확인한다.",
+            "uz": "To‘xtab, atrofni tekshiradi.",
+            "ru": "Остановиться и осмотреться.",
+            "vi": "Dừng lại và quan sát xung quanh."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "경적을 울리며 통과한다.",
+            "uz": "Signal chalib o‘tadi.",
+            "ru": "Проехать, сигналя.",
+            "vi": "Đi qua và bấm còi."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차선을 무시한다.",
+            "uz": "Yo‘l qatorini e’tiborsiz qoldiradi.",
+            "ru": "Игнорировать разметку.",
+            "vi": "Bỏ qua làn đường."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "신호등이 없는 교차로에서는 일시 정지 후 좌우를 확인하고 안전하게 통과해야 합니다.",
+        "uz": "Svetoforsiz chorrahada to'xtab, chap-o'ngni tekshirib, xavfsiz o'tish kerak.",
+        "ru": "На перекрёстке без светофора нужно остановиться, осмотреться и безопасно проехать.",
+        "vi": "Tại ngã tư không có đèn tín hiệu, cần dừng lại, quan sát hai bên và đi qua an toàn."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T026",
+      "type": "text",
+      "questionText": {
+        "ko": "급커브에서 안전하게 주행하는 방법은?",
+        "uz": "Keskin burilishda xavfsiz harakatlanish usuli qaysi?",
+        "ru": "Как безопасно проехать резкий поворот?",
+        "vi": "Cách lái xe an toàn qua khúc cua gắt là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "진입 전에 감속한다.",
+            "uz": "Burilishga kirishdan oldin tezlikni kamaytiradi.",
+            "ru": "Снизить скорость перед входом в поворот.",
+            "vi": "Giảm tốc trước khi vào cua."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "진입 후 급제동한다.",
+            "uz": "Kirgandan keyin keskin tormoz beradi.",
+            "ru": "Резко тормозить после входа.",
+            "vi": "Phanh gấp sau khi vào cua."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 유지한다.",
+            "uz": "Tezlikni o‘zgartirmaydi.",
+            "ru": "Сохранять ту же скорость.",
+            "vi": "Giữ nguyên tốc độ."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "기어를 중립에 둔다.",
+            "uz": "Uzatmani neytralga qo‘yadi.",
+            "ru": "Перевести коробку передач в нейтраль.",
+            "vi": "Chuyển về số N."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "급커브에서는 진입 전에 충분히 감속해야 안전하게 통과할 수 있습니다.",
+        "uz": "Keskin burilishda kirishdan oldin yetarli darajada tezlikni kamaytirish xavfsiz o'tish uchun zarurdir.",
+        "ru": "Перед резким поворотом необходимо заблаговременно снизить скорость для безопасного прохождения.",
+        "vi": "Trước khúc cua gắt, cần giảm tốc đầy đủ để đi qua an toàn."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T027",
+      "type": "text",
+      "questionText": {
+        "ko": "앞차를 추월할 때 가장 중요한 것은?",
+        "uz": "Oldingi mashinani quvib o‘tishda eng muhim narsa nima?",
+        "ru": "Что наиболее важно при обгоне впереди идущего автомобиля?",
+        "vi": "Điều quan trọng nhất khi vượt xe phía trước là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "속도를 급히 높인다.",
+            "uz": "Tezlikni keskin oshiradi.",
+            "ru": "Резко увеличить скорость.",
+            "vi": "Tăng tốc đột ngột."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "반대편 차량 유무를 확인한다.",
+            "uz": "Qarama-qarshi transport bor-yo‘qligini tekshiradi.",
+            "ru": "Проверить наличие встречных автомобилей.",
+            "vi": "Kiểm tra xe ngược chiều."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "경적을 계속 울린다.",
+            "uz": "Doim signal chaladi.",
+            "ru": "Постоянно сигналить.",
+            "vi": "Liên tục bấm còi."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차간거리를 줄인다.",
+            "uz": "Masofani qisqartiradi.",
+            "ru": "Сократить дистанцию.",
+            "vi": "Rút ngắn khoảng cách."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "앞차를 추월할 때는 반대편 차량 유무를 먼저 확인하여 충돌을 방지해야 합니다.",
+        "uz": "Oldingi mashinani quvib o'tishda avvalo qarama-qarshi transport bor-yo'qligini tekshirib, to'qnashuvni oldini olish kerak.",
+        "ru": "При обгоне нужно сначала проверить наличие встречных автомобилей, чтобы избежать столкновения.",
+        "vi": "Khi vượt xe, cần kiểm tra xe ngược chiều trước để tránh va chạm."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T028",
+      "type": "text",
+      "questionText": {
+        "ko": "운전 중 피로를 느낄 때 적절한 행동은?",
+        "uz": "Haydash vaqtida charchoq sezilganda to‘g‘ri harakat qaysi?",
+        "ru": "Что следует сделать при ощущении усталости во время вождения?",
+        "vi": "Cần làm gì khi cảm thấy mệt mỏi khi lái xe?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "계속 운전한다.",
+            "uz": "Haydashni davom ettiradi.",
+            "ru": "Продолжать движение.",
+            "vi": "Tiếp tục lái."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "휴게소에서 휴식한다.",
+            "uz": "Dam olish joyida to‘xtab dam oladi.",
+            "ru": "Остановиться и отдохнуть на стоянке.",
+            "vi": "Dừng lại nghỉ ngơi."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "창문을 닫는다.",
+            "uz": "Derazani yopadi.",
+            "ru": "Закрыть окно.",
+            "vi": "Đóng cửa sổ."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "운전 중 피로를 느끼면 휴게소에서 충분히 휴식한 후 다시 운전하는 것이 안전합니다.",
+        "uz": "Haydash vaqtida charchoq sezilsa, dam olish joyida yetarlicha dam olib, keyin haydash xavfsizdir.",
+        "ru": "При усталости за рулём безопасно остановиться и отдохнуть перед продолжением движения.",
+        "vi": "Khi mệt mỏi khi lái xe, cần dừng lại nghỉ ngơi đầy đủ rồi mới tiếp tục lái."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T029",
+      "type": "text",
+      "questionText": {
+        "ko": "빗길에서 제동거리가 길어지는 이유는?",
+        "uz": "Yomg‘irli yo‘lda tormoz masofasi nega uzayadi?",
+        "ru": "Почему тормозной путь увеличивается на мокрой дороге?",
+        "vi": "Tại sao quãng đường phanh dài hơn khi đường ướt?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "타이어와 노면의 마찰력이 감소하기 때문이다.",
+            "uz": "Shina va yo‘l orasidagi ishqalanish kamaygani uchun.",
+            "ru": "Из-за снижения сцепления шин с дорогой.",
+            "vi": "Do giảm độ bám giữa lốp và mặt đường."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "엔진 출력이 증가하기 때문이다.",
+            "uz": "Dvigatel quvvati oshgani uchun.",
+            "ru": "Из-за увеличения мощности двигателя.",
+            "vi": "Do công suất động cơ tăng."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "차량 무게가 줄어들기 때문이다.",
+            "uz": "Mashina vazni kamaygani uchun.",
+            "ru": "Из-за уменьшения веса автомобиля.",
+            "vi": "Do trọng lượng xe giảm."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "연료가 부족하기 때문이다.",
+            "uz": "Yoqilg‘i kamligi sababli.",
+            "ru": "Из-за нехватки топлива.",
+            "vi": "Do thiếu nhiên liệu."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "빗길에서는 타이어와 노면의 마찰력이 감소하여 제동거리가 길어집니다.",
+        "uz": "Yomg'irli yo'lda shina va yo'l orasidagi ishqalanish kamayganligi sababli tormoz masofasi uzayadi.",
+        "ru": "На мокрой дороге сцепление шин с поверхностью уменьшается, что увеличивает тормозной путь.",
+        "vi": "Trên đường ướt, độ bám giữa lốp và mặt đường giảm nên quãng đường phanh dài hơn."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T030",
+      "type": "text",
+      "questionText": {
+        "ko": "차량 화재 발생 시 가장 먼저 해야 할 것은?",
+        "uz": "Avtomobilda yong‘in chiqsa birinchi nima qilish kerak?",
+        "ru": "Что следует сделать в первую очередь при возгорании автомобиля?",
+        "vi": "Cần làm gì đầu tiên khi xe bị cháy?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "계속 운전한다.",
+            "uz": "Haydashni davom ettiradi.",
+            "ru": "Продолжать движение.",
+            "vi": "Tiếp tục lái."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "안전한 곳에 정차 후 시동을 끈다.",
+            "uz": "Xavfsiz joyga to‘xtab, dvigatelni o‘chiradi.",
+            "ru": "Остановиться в безопасном месте и выключить двигатель.",
+            "vi": "Dừng ở nơi an toàn và tắt động cơ."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "창문을 닫는다.",
+            "uz": "Derazani yopadi.",
+            "ru": "Закрыть окно.",
+            "vi": "Đóng cửa sổ."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "차량 화재 시 안전한 곳에 정차 후 시동을 끄고 차에서 내려야 합니다.",
+        "uz": "Avtomobilda yong'in chiqqanda xavfsiz joyga to'xtab, dvigatelni o'chirib, mashinadan tushish kerak.",
+        "ru": "При возгорании автомобиля нужно остановиться в безопасном месте, выключить двигатель и покинуть машину.",
+        "vi": "Khi xe cháy, cần dừng ở nơi an toàn, tắt động cơ và rời khỏi xe."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T031",
+      "type": "text",
+      "questionText": {
+        "ko": "차량의 제동거리를 줄이기 위한 방법은?",
+        "uz": "Avtomobilning tormoz masofasini kamaytirish usuli qaysi?",
+        "ru": "Как уменьшить тормозной путь автомобиля?",
+        "vi": "Làm thế nào để giảm quãng đường phanh của xe?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "적정 타이어 공기압을 유지한다.",
+            "uz": "Shinalarda me’yoriy bosimni saqlaydi.",
+            "ru": "Поддерживать правильное давление в шинах.",
+            "vi": "Duy trì áp suất lốp đúng tiêu chuẩn."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "차간거리를 줄인다.",
+            "uz": "Masofani qisqartiradi.",
+            "ru": "Сократить дистанцию.",
+            "vi": "Rút ngắn khoảng cách."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "급제동을 반복한다.",
+            "uz": "Keskin tormozni takrorlaydi.",
+            "ru": "Часто резко тормозить.",
+            "vi": "Phanh gấp nhiều lần."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "적정 타이어 공기압을 유지하면 노면과의 마찰력이 최적화되어 제동거리가 줄어듭니다.",
+        "uz": "Shinalarda me'yoriy bosimni saqlash yo'l bilan ishqalanishni optimallashtiradi va tormoz masofasini kamaytiradi.",
+        "ru": "Поддержание правильного давления в шинах оптимизирует сцепление с дорогой и сокращает тормозной путь.",
+        "vi": "Duy trì áp suất lốp đúng giúp tối ưu hóa độ bám đường và giảm quãng đường phanh."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T032",
+      "type": "text",
+      "questionText": {
+        "ko": "보행자가 많은 지역에서 운전할 때 올바른 태도는?",
+        "uz": "Piyodalar ko‘p hududda haydashda to‘g‘ri munosabat qaysi?",
+        "ru": "Как следует вести себя при вождении в районе с большим количеством пешеходов?",
+        "vi": "Thái độ đúng khi lái xe ở khu vực đông người đi bộ là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "속도를 줄이고 주변을 주의 깊게 살핀다.",
+            "uz": "Tezlikni kamaytirib, atrofga diqqat bilan qaraydi.",
+            "ru": "Снизить скорость и внимательно наблюдать вокруг.",
+            "vi": "Giảm tốc và quan sát kỹ xung quanh."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "경적을 계속 울린다.",
+            "uz": "Doim signal chaladi.",
+            "ru": "Постоянно сигналить.",
+            "vi": "Liên tục bấm còi."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차선을 자주 변경한다.",
+            "uz": "Tez-tez yo‘l qatorini o‘zgartiradi.",
+            "ru": "Часто менять полосу.",
+            "vi": "Thường xuyên chuyển làn."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "보행자가 많은 지역에서는 속도를 줄이고 주변을 주의 깊게 살피는 것이 중요합니다.",
+        "uz": "Piyodalar ko'p hududda tezlikni kamaytirib, atrofga diqqat bilan qarash muhimdir.",
+        "ru": "В районе с большим количеством пешеходов важно снизить скорость и внимательно наблюдать вокруг.",
+        "vi": "Ở khu vực đông người đi bộ, cần giảm tốc và quan sát kỹ xung quanh."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T033",
+      "type": "text",
+      "questionText": {
+        "ko": "운전 중 시야 확보를 위해 해야 할 것은?",
+        "uz": "Haydash vaqtida ko‘rish maydonini ta’minlash uchun nima qilish kerak?",
+        "ru": "Что необходимо сделать для обеспечения хорошей видимости во время вождения?",
+        "vi": "Cần làm gì để đảm bảo tầm nhìn khi lái xe?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "앞유리를 깨끗이 유지한다.",
+            "uz": "Old oynani toza saqlaydi.",
+            "ru": "Поддерживать чистоту лобового стекла.",
+            "vi": "Giữ kính chắn gió sạch."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "차간거리를 줄인다.",
+            "uz": "Masofani qisqartiradi.",
+            "ru": "Сократить дистанцию.",
+            "vi": "Rút ngắn khoảng cách."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "상향등을 항상 켠다.",
+            "uz": "Har doim uzoq chiroqni yoqadi.",
+            "ru": "Всегда включать дальний свет.",
+            "vi": "Luôn bật đèn pha xa."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "앞유리를 깨끗이 유지하면 시야 확보에 도움이 되어 안전 운전이 가능합니다.",
+        "uz": "Old oynani toza saqlash ko'rish maydonini ta'minlashga yordam beradi va xavfsiz haydashni ta'minlaydi.",
+        "ru": "Чистое лобовое стекло обеспечивает хорошую видимость и безопасное вождение.",
+        "vi": "Giữ kính chắn gió sạch giúp đảm bảo tầm nhìn tốt và lái xe an toàn."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T034",
+      "type": "text",
+      "questionText": {
+        "ko": "고속도로에서 졸음이 올 때의 올바른 조치는?",
+        "uz": "Avtomagistralda uyqu bosganda to‘g‘ri chora qaysi?",
+        "ru": "Что следует сделать при сонливости на автомагистрали?",
+        "vi": "Cần làm gì khi buồn ngủ trên đường cao tốc?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "계속 운전한다.",
+            "uz": "Haydashni davom ettiradi.",
+            "ru": "Продолжать движение.",
+            "vi": "Tiếp tục lái."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "휴게소에서 휴식한다.",
+            "uz": "Dam olish joyida to‘xtab dam oladi.",
+            "ru": "Остановиться и отдохнуть на стоянке.",
+            "vi": "Dừng lại nghỉ ngơi."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차간거리를 줄인다.",
+            "uz": "Masofani qisqartiradi.",
+            "ru": "Сократить дистанцию.",
+            "vi": "Rút ngắn khoảng cách."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "고속도로에서 졸음이 오면 휴게소에서 충분히 휴식한 후 운전하는 것이 안전합니다.",
+        "uz": "Avtomagistralda uyqu bosganida dam olish joyida yetarlicha dam olib, keyin haydash xavfsizdir.",
+        "ru": "При сонливости на автомагистрали безопасно остановиться на стоянке и отдохнуть.",
+        "vi": "Khi buồn ngủ trên cao tốc, cần dừng lại nghỉ ngơi đầy đủ rồi mới tiếp tục lái."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T035",
+      "type": "text",
+      "questionText": {
+        "ko": "차량의 방향지시등을 사용해야 하는 경우는?",
+        "uz": "Qaysi holatda burilish chirog‘idan foydalanish kerak?",
+        "ru": "В каких случаях следует использовать указатель поворота?",
+        "vi": "Khi nào cần sử dụng đèn xi nhan?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "차선 변경 및 회전 시",
+            "uz": "Yo‘l qatorini o‘zgartirganda va burilganda",
+            "ru": "При смене полосы и повороте",
+            "vi": "Khi chuyển làn và rẽ"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "직진할 때 항상",
+            "uz": "To‘g‘ri ketayotganda har doim",
+            "ru": "Всегда при движении прямо",
+            "vi": "Luôn khi đi thẳng"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "주차 중에만",
+            "uz": "Faqat parkovka vaqtida",
+            "ru": "Только при парковке",
+            "vi": "Chỉ khi đỗ xe"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "비 오는 날에만",
+            "uz": "Faqat yomg‘irli kunda",
+            "ru": "Только в дождливую погоду",
+            "vi": "Chỉ khi trời mưa"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "방향지시등은 차선 변경, 회전, 유턴 시 다른 운전자에게 의도를 알리기 위해 사용합니다.",
+        "uz": "Burilish chirog'i yo'l qatorini o'zgartirganda, burilganda va U-burilishda boshqa haydovchilarga niyatni bildirish uchun ishlatiladi.",
+        "ru": "Указатель поворота используется при смене полосы, повороте и развороте для информирования других водителей.",
+        "vi": "Đèn xi nhan dùng khi chuyển làn, rẽ và quay đầu để thông báo cho các tài xế khác."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T036",
+      "type": "text",
+      "questionText": {
+        "ko": "교차로에서 신호가 없는 경우 우선권은 누구에게 있는가?",
+        "uz": "Svetoforsiz chorrahada ustuvorlik kimda bo‘ladi?",
+        "ru": "Кто имеет преимущество на перекрёстке без светофора?",
+        "vi": "Ai có quyền ưu tiên tại ngã tư không có đèn tín hiệu?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "오른쪽에서 오는 차량",
+            "uz": "O‘ng tomondan kelayotgan transport",
+            "ru": "Транспортное средство, приближающееся справа",
+            "vi": "Xe đến từ bên phải"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "왼쪽에서 오는 차량",
+            "uz": "Chap tomondan kelayotgan transport",
+            "ru": "Транспортное средство, приближающееся слева",
+            "vi": "Xe đến từ bên trái"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "직진 차량",
+            "uz": "To‘g‘ri ketayotgan transport",
+            "ru": "Транспорт, движущийся прямо",
+            "vi": "Xe đi thẳng"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "대형 차량",
+            "uz": "Yirik transport vositasi",
+            "ru": "Крупногабаритное транспортное средство",
+            "vi": "Xe cỡ lớn"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "신호가 없는 교차로에서는 오른쪽에서 오는 차량이 우선권을 가집니다.",
+        "uz": "Svetoforsiz chorrahada o'ng tomondan kelayotgan transport ustuvorlikka ega bo'ladi.",
+        "ru": "На перекрёстке без светофора преимущество имеет транспорт, приближающийся справа.",
+        "vi": "Tại ngã tư không có đèn tín hiệu, xe đến từ bên phải có quyền ưu tiên."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T037",
+      "type": "text",
+      "questionText": {
+        "ko": "겨울철 빙판길에서의 안전 운전 방법은?",
+        "uz": "Qishda muzlagan yo‘lda xavfsiz haydash usuli qaysi?",
+        "ru": "Как безопасно управлять автомобилем на обледенелой дороге зимой?",
+        "vi": "Cách lái xe an toàn trên đường băng vào mùa đông là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "급가속과 급제동을 피한다.",
+            "uz": "Keskin tezlashish va keskin tormozdan qochadi.",
+            "ru": "Избегать резкого ускорения и торможения.",
+            "vi": "Tránh tăng tốc và phanh gấp."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "차간거리를 줄인다.",
+            "uz": "Masofani qisqartiradi.",
+            "ru": "Сократить дистанцию.",
+            "vi": "Rút ngắn khoảng cách."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "핸들을 급히 돌린다.",
+            "uz": "Rulni keskin buradi.",
+            "ru": "Резко поворачивать руль.",
+            "vi": "Đánh lái gấp."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "겨울철 빙판길에서는 급가속과 급제동을 피해야 미끄러짐을 방지할 수 있습니다.",
+        "uz": "Qishda muzlagan yo'lda keskin tezlashish va keskin tormozdan qochish sirpanishni oldini oladi.",
+        "ru": "Зимой на обледенелой дороге избегайте резкого ускорения и торможения для предотвращения заноса.",
+        "vi": "Trên đường băng mùa đông, tránh tăng tốc và phanh gấp để ngăn trượt."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T038",
+      "type": "text",
+      "questionText": {
+        "ko": "차량 점검 시 가장 먼저 확인해야 할 것은?",
+        "uz": "Avtomobilni tekshirishda birinchi navbatda nimani tekshirish kerak?",
+        "ru": "Что следует проверить в первую очередь при осмотре автомобиля?",
+        "vi": "Cần kiểm tra điều gì đầu tiên khi kiểm tra xe?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "타이어 상태",
+            "uz": "Shinalar holati",
+            "ru": "Состояние шин",
+            "vi": "Tình trạng lốp xe"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "라디오 작동 여부",
+            "uz": "Radio ishlashi",
+            "ru": "Работу радио",
+            "vi": "Hoạt động của radio"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "내비게이션 설정",
+            "uz": "Navigator sozlamasi",
+            "ru": "Настройки навигатора",
+            "vi": "Cài đặt định vị"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "시트 위치",
+            "uz": "O‘rindiq holati",
+            "ru": "Положение сиденья",
+            "vi": "Vị trí ghế"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "차량 점검 시 타이어 상태를 가장 먼저 확인해야 안전 운행을 보장할 수 있습니다.",
+        "uz": "Avtomobilni tekshirishda birinchi navbatda shinalar holatini tekshirish xavfsiz harakatni ta'minlaydi.",
+        "ru": "При осмотре автомобиля в первую очередь проверяйте состояние шин для обеспечения безопасной езды.",
+        "vi": "Khi kiểm tra xe, cần kiểm tra tình trạng lốp trước tiên để đảm bảo vận hành an toàn."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T039",
+      "type": "text",
+      "questionText": {
+        "ko": "차량의 안전벨트 착용 목적은?",
+        "uz": "Xavfsizlik kamarini taqishning maqsadi nima?",
+        "ru": "Какова цель использования ремня безопасности?",
+        "vi": "Mục đích của việc thắt dây an toàn là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "사고 시 부상 위험 감소",
+            "uz": "Halokatda jarohat xavfini kamaytirish",
+            "ru": "Снижение риска травм при аварии",
+            "vi": "Giảm nguy cơ chấn thương khi tai nạn"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "연료 절약",
+            "uz": "Yoqilg‘i tejash",
+            "ru": "Экономия топлива",
+            "vi": "Tiết kiệm nhiên liệu"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도 증가",
+            "uz": "Tezlik oshishi",
+            "ru": "Увеличение скорости",
+            "vi": "Tăng tốc độ"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "소음 감소",
+            "uz": "Shovqinni kamaytirish",
+            "ru": "Снижение шума",
+            "vi": "Giảm tiếng ồn"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "안전벨트는 사고 시 부상 위험을 크게 줄여주는 가장 중요한 안전장치입니다.",
+        "uz": "Xavfsizlik kamari halokatda jarohat xavfini sezilarli darajada kamaytiradigan eng muhim xavfsizlik qurilmasidir.",
+        "ru": "Ремень безопасности — важнейшее защитное устройство, значительно снижающее риск травм при аварии.",
+        "vi": "Dây an toàn là thiết bị an toàn quan trọng nhất, giảm đáng kể nguy cơ chấn thương khi tai nạn."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T040",
+      "type": "text",
+      "questionText": {
+        "ko": "운전 중 휴대전화를 사용하는 경우의 위험은?",
+        "uz": "Haydash vaqtida telefon ishlatishning xavfi nima?",
+        "ru": "В чём опасность использования мобильного телефона во время вождения?",
+        "vi": "Nguy hiểm của việc sử dụng điện thoại khi lái xe là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "주의력 분산으로 사고 위험 증가",
+            "uz": "Diqqat chalg‘ishi tufayli halokat xavfi oshadi",
+            "ru": "Повышение риска аварии из-за отвлечения внимания",
+            "vi": "Tăng nguy cơ tai nạn do mất tập trung"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "연료 소비 감소",
+            "uz": "Yoqilg‘i sarfi kamayadi",
+            "ru": "Снижение расхода топлива",
+            "vi": "Giảm tiêu hao nhiên liệu"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도 유지",
+            "uz": "Tezlikni saqlab turish",
+            "ru": "Поддержание скорости",
+            "vi": "Giữ nguyên tốc độ"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "소음 차단",
+            "uz": "Shovqinni to‘sish",
+            "ru": "Блокировка шума",
+            "vi": "Chặn tiếng ồn"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "운전 중 휴대전화를 사용하면 주의력이 분산되어 사고 위험이 크게 증가합니다.",
+        "uz": "Haydash vaqtida telefon ishlatish diqqatni chalg'itadi va halokat xavfini sezilarli oshiradi.",
+        "ru": "Использование телефона за рулём отвлекает внимание и значительно повышает риск аварии.",
+        "vi": "Sử dụng điện thoại khi lái xe làm mất tập trung và tăng đáng kể nguy cơ tai nạn."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T041",
+      "type": "text",
+      "questionText": {
+        "ko": "야간 운전 시 전조등 사용 방법으로 옳은 것은?",
+        "uz": "Tunda haydashda faralarni ishlatishning to‘g‘ri usuli qaysi?",
+        "ru": "Как правильно использовать фары при ночном вождении?",
+        "vi": "Cách sử dụng đèn pha đúng khi lái xe ban đêm là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "상황에 따라 상향등과 하향등을 전환한다.",
+            "uz": "Vaziyatga qarab uzoq va yaqin chiroqlarni almashtiradi.",
+            "ru": "Переключать дальний и ближний свет в зависимости от ситуации.",
+            "vi": "Chuyển đổi giữa đèn pha xa và gần tùy tình huống."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "항상 상향등만 사용한다.",
+            "uz": "Har doim uzoq chiroqni yoqadi.",
+            "ru": "Всегда использовать только дальний свет.",
+            "vi": "Luôn bật đèn pha xa."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "전조등을 켜지 않는다.",
+            "uz": "Faralarni yoqmaydi.",
+            "ru": "Не включать фары.",
+            "vi": "Không bật đèn pha."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "비상등을 켠다.",
+            "uz": "Avariya chirog‘ini yoqadi.",
+            "ru": "Включить аварийную сигнализацию.",
+            "vi": "Bật đèn cảnh báo nguy hiểm."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "야간 운전 시 상황에 따라 상향등과 하향등을 적절히 전환해야 합니다.",
+        "uz": "Tunda haydashda vaziyatga qarab uzoq va yaqin chiroqlarni to'g'ri almashtirish kerak.",
+        "ru": "При ночном вождении необходимо переключать дальний и ближний свет в зависимости от ситуации.",
+        "vi": "Khi lái xe ban đêm, cần chuyển đổi giữa đèn pha xa và gần phù hợp với tình huống."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T042",
+      "type": "text",
+      "questionText": {
+        "ko": "안전거리를 확보해야 하는 이유는?",
+        "uz": "Xavfsiz masofani saqlashning sababi nima?",
+        "ru": "Почему необходимо соблюдать безопасную дистанцию?",
+        "vi": "Tại sao cần giữ khoảng cách an toàn?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "돌발 상황에 대비하기 위해",
+            "uz": "Kutilmagan vaziyatga tayyor turish uchun",
+            "ru": "Чтобы быть готовым к внезапной ситуации",
+            "vi": "Để chuẩn bị cho tình huống bất ngờ"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "속도를 높이기 위해",
+            "uz": "Tezlikni oshirish uchun",
+            "ru": "Чтобы увеличить скорость",
+            "vi": "Để tăng tốc"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "연료를 절약하기 위해",
+            "uz": "Yoqilg‘i tejash uchun",
+            "ru": "Чтобы экономить топливо",
+            "vi": "Để tiết kiệm nhiên liệu"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차량을 크게 보이게 하기 위해",
+            "uz": "Mashina kattaroq ko‘rinishi uchun",
+            "ru": "Чтобы автомобиль казался больше",
+            "vi": "Để xe trông lớn hơn"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "안전거리를 확보하면 돌발 상황에서 충분한 반응 시간을 가질 수 있습니다.",
+        "uz": "Xavfsiz masofani saqlash kutilmagan vaziyatlarda yetarli reaksiya vaqtini beradi.",
+        "ru": "Соблюдение безопасной дистанции обеспечивает достаточное время для реакции в экстренной ситуации.",
+        "vi": "Giữ khoảng cách an toàn giúp có đủ thời gian phản ứng trong tình huống bất ngờ."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T043",
+      "type": "text",
+      "questionText": {
+        "ko": "터널 진입 시 운전자의 올바른 행동은?",
+        "uz": "Tunnelga kirishda haydovchining to‘g‘ri harakati qaysi?",
+        "ru": "Какое правильное действие водителя при въезде в тоннель?",
+        "vi": "Hành động đúng của tài xế khi vào đường hầm là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "전조등을 켠다.",
+            "uz": "Faralarni yoqadi.",
+            "ru": "Включить фары.",
+            "vi": "Bật đèn pha."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "차간거리를 줄인다.",
+            "uz": "Masofani qisqartiradi.",
+            "ru": "Сократить дистанцию.",
+            "vi": "Rút ngắn khoảng cách."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "상향등만 사용한다.",
+            "uz": "Faqat uzoq chiroqni ishlatadi.",
+            "ru": "Использовать только дальний свет.",
+            "vi": "Chỉ dùng đèn pha xa."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "터널에 진입할 때는 전조등을 켜서 시야를 확보하고 안전하게 운전해야 합니다.",
+        "uz": "Tunnelga kirishda faralarni yoqib, ko'rish maydonini ta'minlab, xavfsiz haydash kerak.",
+        "ru": "При въезде в тоннель необходимо включить фары для обеспечения видимости и безопасного вождения.",
+        "vi": "Khi vào đường hầm, cần bật đèn pha để đảm bảo tầm nhìn và lái xe an toàn."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T044",
+      "type": "text",
+      "questionText": {
+        "ko": "운전 중 타이어가 펑크 났을 때의 올바른 조치는?",
+        "uz": "Haydash vaqtida shina yorilib qolsa to‘g‘ri chora qaysi?",
+        "ru": "Как правильно действовать при проколе шины во время движения?",
+        "vi": "Cần làm gì đúng khi lốp xe bị thủng أثناء lái xe?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "급제동한다.",
+            "uz": "Keskin tormoz beradi.",
+            "ru": "Резко тормозить.",
+            "vi": "Phanh gấp."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "핸들을 단단히 잡고 서서히 감속한다.",
+            "uz": "Rulni mahkam ushlab, asta-sekin tezlikni kamaytiradi.",
+            "ru": "Крепко держать руль и постепенно снижать скорость.",
+            "vi": "Giữ chặt vô lăng và giảm tốc từ từ."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "핸들을 급히 돌린다.",
+            "uz": "Rulni keskin buradi.",
+            "ru": "Резко повернуть руль.",
+            "vi": "Đánh lái gấp."
+          }
+        }
+      ],
+      "correctAnswerId": "B",
+      "explanation": {
+        "ko": "운전 중 타이어 펑크 시 핸들을 단단히 잡고 서서히 감속하는 것이 가장 안전합니다.",
+        "uz": "Haydash vaqtida shina yorilib qolsa, rulni mahkam ushlab, asta-sekin tezlikni kamaytirish eng xavfsizdir.",
+        "ru": "При проколе шины во время движения безопаснее всего крепко держать руль и постепенно снижать скорость.",
+        "vi": "Khi lốp bị thủng khi đang lái, an toàn nhất là giữ chặt vô lăng và giảm tốc từ từ."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T045",
+      "type": "text",
+      "questionText": {
+        "ko": "비상등은 언제 사용하는가?",
+        "uz": "Avariya chirog‘i qachon yoqiladi?",
+        "ru": "Когда используется аварийная сигнализация?",
+        "vi": "Khi nào sử dụng đèn cảnh báo nguy hiểm?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "긴급 상황이나 차량 고장 시",
+            "uz": "Favqulodda vaziyat yoki mashina nosozligida",
+            "ru": "При чрезвычайной ситуации или поломке автомобиля",
+            "vi": "Khi khẩn cấp hoặc xe bị hỏng"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "항상 주행 중에",
+            "uz": "Har doim harakat vaqtida",
+            "ru": "Всегда во время движения",
+            "vi": "Luôn khi đang lái"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 높일 때",
+            "uz": "Tezlikni oshirganda",
+            "ru": "При увеличении скорости",
+            "vi": "Khi tăng tốc"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "비 오는 날에만",
+            "uz": "Faqat yomg‘irli kunda",
+            "ru": "Только в дождливую погоду",
+            "vi": "Chỉ khi trời mưa"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "비상등은 긴급 상황이나 차량 고장 시 다른 차량에게 위험을 알리기 위해 사용합니다.",
+        "uz": "Avariya chirog'i favqulodda vaziyat yoki mashina nosozligida boshqa transportga xavfni bildirish uchun ishlatiladi.",
+        "ru": "Аварийная сигнализация используется при чрезвычайной ситуации или поломке для предупреждения других водителей.",
+        "vi": "Đèn cảnh báo nguy hiểm dùng khi khẩn cấp hoặc xe hỏng để thông báo cho các xe khác."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T046",
+      "type": "text",
+      "questionText": {
+        "ko": "안개가 짙은 날 운전 시 올바른 방법은?",
+        "uz": "Qalin tuman paytida haydashning to‘g‘ri usuli qaysi?",
+        "ru": "Как правильно управлять автомобилем в густом тумане?",
+        "vi": "Cách lái xe đúng khi sương mù dày đặc là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "안개등이나 하향등을 사용한다.",
+            "uz": "Tuman chirog‘i yoki yaqin chiroqni yoqadi.",
+            "ru": "Использовать противотуманные фары или ближний свет.",
+            "vi": "Sử dụng đèn sương mù hoặc đèn chiếu gần."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "상향등만 사용한다.",
+            "uz": "Faqat uzoq chiroqni yoqadi.",
+            "ru": "Использовать только дальний свет.",
+            "vi": "Chỉ dùng đèn pha xa."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차간거리를 줄인다.",
+            "uz": "Masofani qisqartiradi.",
+            "ru": "Сократить дистанцию.",
+            "vi": "Rút ngắn khoảng cách."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "짙은 안개에서는 안개등이나 하향등을 사용해야 합니다. 상향등은 빛이 반사되어 역효과입니다.",
+        "uz": "Qalin tumanda tuman chirog'i yoki yaqin chiroqni ishlatish kerak. Uzoq chiroq akslanib, teskari ta'sir qiladi.",
+        "ru": "В густом тумане используйте противотуманные фары или ближний свет. Дальний свет отражается и ухудшает видимость.",
+        "vi": "Trong sương mù dày, dùng đèn sương mù hoặc đèn chiếu gần. Đèn pha xa bị phản xạ gây ngược hiệu quả."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T047",
+      "type": "text",
+      "questionText": {
+        "ko": "어린이 보호구역에서의 올바른 운전 방법은?",
+        "uz": "Bolalar himoya hududida to‘g‘ri haydash usuli qaysi?",
+        "ru": "Как правильно вести автомобиль в зоне защиты детей?",
+        "vi": "Cách lái xe đúng trong khu vực bảo vệ trẻ em là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "서행하며 주의를 기울인다.",
+            "uz": "Sekin yurib, diqqatli bo‘ladi.",
+            "ru": "Двигаться медленно и быть внимательным.",
+            "vi": "Chạy chậm và chú ý."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "경적을 계속 울린다.",
+            "uz": "Doim signal chaladi.",
+            "ru": "Постоянно сигналить.",
+            "vi": "Liên tục bấm còi."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "차선을 자주 변경한다.",
+            "uz": "Tez-tez yo‘l qatorini o‘zgartiradi.",
+            "ru": "Часто менять полосу.",
+            "vi": "Thường xuyên chuyển làn."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "어린이 보호구역에서는 서행하며 어린이의 갑작스러운 행동에 대비해야 합니다.",
+        "uz": "Bolalar himoya hududida sekin yurib, bolalarning kutilmagan harakatlariga tayyor turish kerak.",
+        "ru": "В зоне защиты детей нужно ехать медленно и быть готовым к неожиданным действиям детей.",
+        "vi": "Trong khu vực bảo vệ trẻ em, cần chạy chậm và sẵn sàng cho hành động bất ngờ của trẻ."
+      },
+      "category": "교통법규"
+    },
+    {
+      "id": "T048",
+      "type": "text",
+      "questionText": {
+        "ko": "빗길에서 미끄러짐을 방지하는 방법은?",
+        "uz": "Yomg‘irli yo‘lda sirpanishni oldini olish usuli qaysi?",
+        "ru": "Как предотвратить занос на мокрой дороге?",
+        "vi": "Cách ngăn ngừa trượt trên đường ướt là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "속도를 줄이고 급조작을 피한다.",
+            "uz": "Tezlikni kamaytirib, keskin harakatlardan qochadi.",
+            "ru": "Снизить скорость и избегать резких манёвров.",
+            "vi": "Giảm tốc và tránh thao tác đột ngột."
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "급가속한다.",
+            "uz": "Keskin tezlashadi.",
+            "ru": "Резко ускоряться.",
+            "vi": "Tăng tốc đột ngột."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "차간거리를 줄인다.",
+            "uz": "Masofani qisqartiradi.",
+            "ru": "Сократить дистанцию.",
+            "vi": "Rút ngắn khoảng cách."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "핸들을 급히 돌린다.",
+            "uz": "Rulni keskin buradi.",
+            "ru": "Резко поворачивать руль.",
+            "vi": "Đánh lái gấp."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "빗길에서는 속도를 줄이고 급조작을 피하면 미끄러짐을 예방할 수 있습니다.",
+        "uz": "Yomg'irli yo'lda tezlikni kamaytirib, keskin harakatlardan qochish sirpanishni oldini oladi.",
+        "ru": "На мокрой дороге снижение скорости и плавное управление предотвращают занос.",
+        "vi": "Trên đường ướt, giảm tốc và tránh thao tác đột ngột giúp ngăn trượt."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T049",
+      "type": "text",
+      "questionText": {
+        "ko": "차량 정비의 목적은?",
+        "uz": "Avtomobil texnik xizmatining maqsadi nima?",
+        "ru": "Какова цель технического обслуживания автомобиля?",
+        "vi": "Mục đích của việc bảo dưỡng xe là gì?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "안전 운행과 고장 예방",
+            "uz": "Xavfsiz harakat va nosozlikning oldini olish",
+            "ru": "Обеспечение безопасной эксплуатации и предотвращение поломок",
+            "vi": "Đảm bảo vận hành an toàn và phòng ngừa hỏng hóc"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "속도 증가",
+            "uz": "Tezlikni oshirish",
+            "ru": "Увеличение скорости",
+            "vi": "Tăng tốc độ"
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "연료 낭비",
+            "uz": "Yoqilg‘i sarfini oshirish",
+            "ru": "Увеличение расхода топлива",
+            "vi": "Tăng tiêu hao nhiên liệu"
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "소음 증가",
+            "uz": "Shovqinni oshirish",
+            "ru": "Увеличение шума",
+            "vi": "Tăng tiếng ồn"
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "정기적인 차량 정비는 안전 운행을 보장하고 차량 고장을 예방합니다.",
+        "uz": "Muntazam texnik xizmat xavfsiz harakatni ta'minlaydi va mashina nosozligini oldini oladi.",
+        "ru": "Регулярное техническое обслуживание обеспечивает безопасную эксплуатацию и предотвращает поломки.",
+        "vi": "Bảo dưỡng định kỳ đảm bảo vận hành an toàn và phòng ngừa hỏng hóc."
+      },
+      "category": "안전운전"
+    },
+    {
+      "id": "T050",
+      "type": "text",
+      "questionText": {
+        "ko": "교통사고 발생 시 가장 먼저 해야 할 일은?",
+        "uz": "Yo‘l-transport hodisasi yuz berganda birinchi nima qilish kerak?",
+        "ru": "Что следует сделать в первую очередь при дорожно-транспортном происшествии?",
+        "vi": "Cần làm gì đầu tiên khi xảy ra tai nạn giao thông?"
+      },
+      "answers": [
+        {
+          "id": "A",
+          "answerText": {
+            "ko": "부상자 구호 및 119 신고",
+            "uz": "Jabrlanganlarga yordam berish va 119 ga qo‘ng‘iroq qilish",
+            "ru": "Оказать помощь пострадавшим и позвонить 119",
+            "vi": "Cứu giúp người bị thương và gọi 119"
+          }
+        },
+        {
+          "id": "B",
+          "answerText": {
+            "ko": "현장을 즉시 떠난다.",
+            "uz": "Voqea joyini darhol tark etadi.",
+            "ru": "Немедленно покинуть место происшествия.",
+            "vi": "Rời khỏi hiện trường ngay lập tức."
+          }
+        },
+        {
+          "id": "C",
+          "answerText": {
+            "ko": "속도를 높인다.",
+            "uz": "Tezlikni oshiradi.",
+            "ru": "Увеличить скорость.",
+            "vi": "Tăng tốc."
+          }
+        },
+        {
+          "id": "D",
+          "answerText": {
+            "ko": "경적을 울린다.",
+            "uz": "Signal chaladi.",
+            "ru": "Подать звуковой сигнал.",
+            "vi": "Bấm còi."
+          }
+        }
+      ],
+      "correctAnswerId": "A",
+      "explanation": {
+        "ko": "교통사고 발생 시 부상자를 구호하고 119에 신고하는 것이 최우선입니다.",
+        "uz": "Yo'l-transport hodisasida jabrlanganlarga yordam berish va 119 ga qo'ng'iroq qilish birinchi navbatda bajarilishi kerak.",
+        "ru": "При ДТП в первую очередь нужно оказать помощь пострадавшим и вызвать скорую помощь (119).",
+        "vi": "Khi xảy ra tai nạn giao thông, ưu tiên hàng đầu là cứu giúp người bị thương và gọi 119."
+      },
+      "category": "교통법규"
+    }
+  ]
+}

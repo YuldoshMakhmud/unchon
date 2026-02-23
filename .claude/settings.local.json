@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter analyze:*)",
+      "Bash(flutter devices:*)",
+      "Bash(flutter build:*)",
+      "Bash(flutter pub get:*)",
+      "Bash(flutter pub deps:*)",
+      "Bash(curl:*)",
+      "WebFetch(domain:commons.wikimedia.org)",
+      "Bash(python3:*)",
+      "Bash(brew install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(flutter pub add:*)",
+      "Bash(flutter pub run:*)",
+      "Bash(flutter test:*)",
+      "Bash(keytool -genkey:*)"
+    ]
+  }
+}

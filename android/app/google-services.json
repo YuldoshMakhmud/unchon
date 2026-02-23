@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "625029449765",
+    "project_id": "unchonapp",
+    "storage_bucket": "unchonapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:625029449765:android:f03917b3d19173de05d7cc",
+        "android_client_info": {
+          "package_name": "com.prava.unchonapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoW0t8THLtkz3pqcO4PY4bTUs_hnYBjpk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
